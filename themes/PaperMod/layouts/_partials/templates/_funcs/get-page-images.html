@@ -17,6 +17,11 @@
   {{- with site.Params.images }}
     {{- $imgParams = first 1 . }}
   {{- end }}
+  {{- if and (not $imgParams) (not (partial "is-strategic-reprint.html" .)) }}
+    {{- with site.Params.shareImage }}
+      {{- $imgParams = slice . }}
+    {{- end }}
+  {{- end }}
 {{- end }}
 {{/* Parse page's images parameter. */}}
 {{- range $imgParams }}

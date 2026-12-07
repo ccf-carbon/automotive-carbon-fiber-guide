@@ -1,63 +1,87 @@
 [
   {
-    "id": "sourcing",
-    "title": "Sourcing & wholesale",
-    "description": "Compare partners, plan a first order and build a viable product range.",
-    "guides": [
-      "automotive-carbon-fiber-wholesale-guide",
-      "how-to-find-a-reliable-automotive-carbon-fiber-manufacturer",
-      "how-to-choose-a-carbon-fiber-parts-supplier",
-      "questions-to-ask-carbon-fiber-supplier",
-      "carbon-fiber-moq-guide",
-      "how-to-start-carbon-fiber-automotive-parts-business",
-      "carbon-fiber-quote-hardware-scope",
-      "carbon-fiber-purchase-order-units",
-      "carbon-fiber-trial-order-cash-budget",
-      "carbon-fiber-mirror-caps-overlay-vs-replacement-wholesale",
-      "bmw-g80-m3-carbon-fiber-parts-guide",
-      "bmw-g82-m4-carbon-fiber-parts-guide",
-      "porsche-992-carbon-fiber-parts-guide",
-      "mercedes-w206-carbon-fiber-parts-guide",
-      "audi-rs6-carbon-fiber-parts-guide"
-    ]
-  },
-  {
-    "id": "quality",
-    "title": "Samples & fitment",
-    "description": "Define acceptance criteria and reduce installation and return risks.",
-    "guides": [
-      "carbon-fiber-sample-evaluation",
-      "carbon-fiber-fitment-hidden-cost",
-      "carbon-fiber-parts-bmw-m3-m4-g80-g82",
-      "carbon-fiber-prototype-release-scope"
-    ]
-  },
-  {
     "id": "materials",
-    "title": "Materials & manufacturing",
-    "description": "Understand construction and verify who makes the parts.",
+    "title": "Carbon Fiber Materials",
+    "description": "Compare dry carbon, wet layup and prepreg construction.",
     "guides": [
       "dry-vs-wet-carbon-fiber",
-      "about-ccf-automotive-carbon-fiber-manufacturer",
       "prepreg-carbon-fiber-automotive-parts"
     ]
   },
   {
-    "id": "development",
-    "title": "OEM & ODM development",
-    "description": "Prepare a project brief, tooling agreement and approval plan.",
+    "id": "manufacturing",
+    "title": "Manufacturing & Technology",
+    "description": "Understand layup, curing and surface finishing, and review CCF’s published production processes.",
     "guides": [
-      "automotive-carbon-fiber-oem-odm-complete-guide",
-      "carbon-fiber-photo-development-brief"
+      "how-automotive-carbon-fiber-parts-are-made",
+      "automotive-carbon-fiber-surface-finishing-guide",
+      "about-ccf-automotive-carbon-fiber-manufacturer"
     ]
   },
   {
-    "id": "logistics",
-    "title": "Importing & selling",
-    "description": "Plan landed cost and maintain accurate product and fitment data.",
+    "id": "quality",
+    "title": "Quality Control & Fitment",
+    "description": "Evaluate samples, test vehicle fitment and define acceptance criteria.",
     "guides": [
+      "carbon-fiber-sample-evaluation",
+      "how-automotive-carbon-fiber-fitment-is-tested",
+      "carbon-fiber-fitment-hidden-cost"
+    ]
+  },
+  {
+    "id": "applications",
+    "title": "Automotive Applications",
+    "description": "Check fitment variables by vehicle platform and component.",
+    "guides": [
+      "carbon-fiber-parts-bmw-m3-m4-g80-g82",
+      "bmw-g80-m3-carbon-fiber-parts-guide",
+      "bmw-g82-m4-carbon-fiber-parts-guide",
+      "porsche-992-carbon-fiber-parts-guide",
+      "mercedes-w206-carbon-fiber-parts-guide",
+      "audi-rs6-carbon-fiber-parts-guide",
+      "carbon-fiber-mirror-caps-overlay-vs-replacement-wholesale"
+    ]
+  },
+  {
+    "id": "sourcing",
+    "title": "Sourcing & Supplier Selection",
+    "description": "Verify manufacturers and compare evidence for your shortlist. Supplier roundups reflect CCF’s perspective.",
+    "guides": [
+      "how-to-find-a-reliable-automotive-carbon-fiber-manufacturer",
+      "how-to-choose-a-carbon-fiber-parts-supplier",
+      "questions-to-ask-carbon-fiber-supplier",
+      "how-to-source-automotive-parts-from-china",
+      "best-automotive-carbon-fiber-parts-suppliers-china-2026",
+      "custom-carbon-fiber-car-parts-manufacturers-worldwide",
+      "top-10-automotive-carbon-fiber-parts-manufacturers-2026"
+    ]
+  },
+  {
+    "id": "wholesale",
+    "title": "Wholesale & Procurement",
+    "description": "Plan quantities, quote scope, landed cost and resale operations.",
+    "guides": [
+      "automotive-carbon-fiber-wholesale-guide",
+      "carbon-fiber-moq-guide",
+      "carbon-fiber-quote-hardware-scope",
+      "carbon-fiber-purchase-order-units",
+      "carbon-fiber-trial-order-cash-budget",
       "how-to-import-carbon-fiber-car-parts-from-china",
-      "selling-carbon-fiber-amazon-aces-fitment"
+      "selling-carbon-fiber-amazon-aces-fitment",
+      "how-to-choose-products-automotive-ecommerce-store",
+      "how-to-start-carbon-fiber-automotive-parts-business",
+      "how-to-start-automotive-aftermarket-brand"
+    ]
+  },
+  {
+    "id": "development",
+    "title": "OEM/ODM Development",
+    "description": "Prepare a development brief, define tooling scope and agree how to release a prototype.",
+    "guides": [
+      "automotive-carbon-fiber-oem-odm-complete-guide",
+      "carbon-fiber-photo-development-brief",
+      "carbon-fiber-prototype-release-scope",
+      "private-label-carbon-fiber-parts-explained"
     ]
   }
 ]

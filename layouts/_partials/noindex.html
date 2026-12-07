@@ -1,0 +1,2 @@
+{{- $emptyTaxonomy := and (in (slice "taxonomy" "term") .Kind) (not .Pages) -}}
+{{- return (or (eq .Kind "404") $emptyTaxonomy .Params.robotsNoIndex) -}}

@@ -112,11 +112,11 @@
   .mobile-toc li { margin: 10px 0; font-size: 14px; line-height: 1.6; }
 }
 @media (max-width: 760px) {
-  .header-nav { line-height: 1.4; padding-top: 16px; padding-bottom: 10px; }
+  .header-nav { line-height: 1.4; padding-top: 12px; padding-bottom: 8px; }
   .header-nav .logo { width: 100%; }
   .header-nav .logo a { font-size: 20px; letter-spacing: -.035em; }
-  #menu.menu { width: 100%; overflow: visible; white-space: normal; flex-wrap: wrap; gap: 0 18px; margin-top: 10px; }
-  #menu a { display: flex; align-items: center; min-height: 40px; font-size: 13px; }
+  #menu.menu { width: 100%; overflow: visible; white-space: normal; flex-wrap: wrap; gap: 0 14px; margin-top: 4px; }
+  #menu a { display: flex; align-items: center; min-height: 36px; font-size: 13px; }
   .main { padding-top: 16px; }
   .main .profile { padding: 32px 24px; }
   .profile h1 { font-size: 36px; }

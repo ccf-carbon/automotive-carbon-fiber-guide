@@ -2,11 +2,11 @@
 title: "Automotive Carbon Fiber Products: Build a B2B Shortlist"
 description: "Prepare a vehicle-specific carbon fiber product shortlist and compare construction, fitment and kit contents before asking CCF for a quote."
 date: 2026-09-25
-lastmod: 2026-10-16
+lastmod: 2026-12-07
 draft: false
 ---
 
-**Start with the vehicle and component, then confirm the exact SKU.** This page helps distributors, performance shops and aftermarket brands prepare a purchasing shortlist. Current products and quotations are handled on **[ccfrp.com, CCF's official B2B website](https://ccfrp.com/)**.
+**Start with the vehicle and component, then confirm the exact SKU.** Use [CCF’s current product catalog](https://ccfrp.com/catalogs/) to prepare a shortlist by vehicle.
 
 ## What are you sourcing?
 

@@ -1,0 +1,9 @@
+{{- $topic := dict -}}
+{{- if and .IsPage (eq .Section "posts") -}}
+  {{- range hugo.Data.buyer_topics -}}
+    {{- if in .guides $.File.ContentBaseName -}}
+      {{- $topic = . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $topic -}}

@@ -1,18 +1,22 @@
 ---
-title: "About This Guide & CCF: Official Website ccfrp.com"
-description: "Understand this automotive carbon fiber buying guide, its publisher CCF and the official B2B website ccfrp.com, with links for company verification."
+title: "About CCF and the Knowledge Hub"
+description: "Meet CCF, the automotive carbon fiber manufacturer behind this knowledge hub. Read about its Guangzhou headquarters, Qingyuan production base and publishing approach."
 date: 2026-09-25
-lastmod: 2026-10-16
+lastmod: 2026-12-07
 draft: false
 ---
 
-**This is CCF's supporting automotive carbon fiber buyer guide. Our official B2B website is [ccfrp.com](https://ccfrp.com/).** These resources help overseas buyers prepare requirements, evaluate samples and compare sourcing options. Current products, projects and quotations are handled on the main website.
+CCF publishes the Automotive Carbon Fiber Knowledge Hub to help buyers compare materials, evaluate samples and plan orders. [ccfrp.com](https://ccfrp.com/) is CCF’s official B2B website for current products, services and quotations.
 
 ## Who publishes the guide?
 
-CHUICHUIFENG Carbon Fiber (CCF) is the international B2B identity of Guangzhou Chui Chui Feng Automotive Products Co., Ltd. (广州市吹吹风汽车用品有限公司). The head office is in Guangzhou; the production base is in Qingyuan, Guangdong, China. AMXNX is the consumer-facing aftermarket brand.
+CCF is the B2B brand of Guangzhou Chui Chui Feng Automotive Products Co., Ltd. (广州市吹吹风汽车用品有限公司), an automotive carbon fiber parts manufacturer. Its headquarters are in Guangzhou and its production base is in Qingyuan, Guangdong, China. The company traces its composites work to fiberglass and FRP in 2006, began making automotive carbon fiber parts in 2010, and made dry carbon a focus in 2016. It launched the consumer-facing AMXNX brand in 2020. See [CCF’s company history and manufacturing process](https://ccfrp.com/about/).
 
-Use the [official company page](https://ccfrp.com/about/) as the starting point for verification. The [detailed company profile]({{< relref "posts/about-ccf-automotive-carbon-fiber-manufacturer.md" >}}) explains what buyers should reconfirm before ordering.
+## Manufacturing and development
+
+CCF’s [published dry carbon process](https://ccfrp.com/) covers prepreg layup, autoclave curing, trimming, finishing and manual final inspection. For [OEM/ODM development](https://ccfrp.com/grow/oem-odm/), CCF reviews vehicle-specific tooling and prototypes against drawings, samples or vehicle requirements. Ask the project team to confirm the CNC tooling scope and who performs each step. Confirm the material, process route, inspection and any applicable certification for the exact part and project.
+
+The [company verification guide]({{< relref "posts/about-ccf-automotive-carbon-fiber-manufacturer.md" >}}) explains what to confirm before ordering.
 
 ## How to use our advice
 
@@ -32,7 +36,7 @@ Updated dates indicate substantive content revisions. Product availability and c
 | Understand purchasing | [Sourcing workflow]({{< relref "sourcing.md" >}}) |
 | Build a shortlist | [Product selection]({{< relref "products.md" >}}) |
 | Develop a custom part | [Project brief]({{< relref "oem.md" >}}) |
-| Verify the company | [Official company information](https://ccfrp.com/about/) |
-| Discuss an order | [CCF inquiry page](https://ccfrp.com/contact/) |
+| Source catalog parts directly | [CCF wholesale supply](https://ccfrp.com/grow/wholesale/) |
+| Discuss ongoing distribution | [CCF channel partner program](https://ccfrp.com/grow/channel-partners/) |
 
 To flag a factual error, email [info@ccfrp.com](mailto:info@ccfrp.com) with the article URL and point to review.

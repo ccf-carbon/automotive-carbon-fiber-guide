@@ -1,5 +1,5 @@
-baseURL: "https://chuichuifeng-carbon.github.io/automotive-carbon-fiber-guide/"
-title: "Automotive Carbon Fiber Buying Guide | CCF"
+baseURL: "https://ccf-carbon.github.io/automotive-carbon-fiber-guide/"
+title: "Automotive Carbon Fiber Knowledge Hub | CCF"
 
 theme: "PaperMod"
 
@@ -20,12 +20,13 @@ languages:
 params:
   env: production
 
-  author: "CHUICHUIFENG Carbon Fiber"
+  author: "CCF"
 
-  description: "Practical automotive carbon fiber buying guides for B2B buyers: compare suppliers, inspect samples, verify fitment and plan OEM/ODM projects. Official CCF website: ccfrp.com."
+  description: "CCF's knowledge hub for automotive carbon fiber materials, manufacturing, fitment and B2B procurement, with practical guides for wholesale and OEM/ODM buyers."
+  shareImage: "images/posts/carbon-fiber-weave-closeup.jpg"
 
   label:
-    text: "CHUICHUIFENG Carbon Fiber"
+    text: "CCF Knowledge Hub"
 
   assets:
     favicon: "favicon.svg"
@@ -41,25 +42,10 @@ params:
   ShowToc: true
   TocOpen: true
 
-  homeInfoParams:
-    Title: "Automotive Carbon Fiber Guide"
-    Content: >
-      Practical guides for sourcing, manufacturing, fitment, OEM/ODM,
-      wholesale, and automotive carbon fiber business development.
-
   profileMode:
     enabled: true
-
-    title: "Automotive Carbon Fiber Buying Guides"
-
-    subtitle: "For distributors, performance shops and automotive brands. Compare suppliers, verify fitment and approve your first order with practical buying checklists. Official CCF website: ccfrp.com."
-
-    buttons:
-      - name: "Explore Guides"
-        url: "posts/"
-
-      - name: "Visit CCF · ccfrp.com"
-        url: "https://ccfrp.com/"
+    title: "Automotive Carbon Fiber Knowledge Hub"
+    subtitle: "Explore materials, manufacturing and fitment. Use CCF's buying guides to plan procurement and OEM/ODM projects for aftermarket brands, wholesalers, distributors, importers and performance shops."
 
 menu:
   main:
@@ -94,11 +80,6 @@ menu:
       url: "/contact/"
       weight: 60
 
-    - identifier: website
-      name: "CCF · ccfrp.com"
-      url: "https://ccfrp.com/"
-      weight: 70
-
 markup:
   goldmark:
     renderer:
@@ -109,6 +90,14 @@ outputs:
     - HTML
     - RSS
     - JSON
+    - LLMSTXT
+
+outputFormats:
+  LLMSTXT:
+    mediaType: "text/plain"
+    baseName: "llms"
+    isPlainText: true
+    notAlternative: true
 
 caches:
   images:

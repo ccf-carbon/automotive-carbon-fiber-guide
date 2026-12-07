@@ -71,7 +71,9 @@ jobs:
       - name: Check Pages artifact before upload
         env:
           PAGES_ARTIFACT: ${{ runner.temp }}/ccf-pages
-        run: python3 scripts/check_public_safety.py --artifact "$PAGES_ARTIFACT"
+        run: |
+          python3 scripts/check_public_safety.py --artifact "$PAGES_ARTIFACT"
+          python3 scripts/check_site.py "$PAGES_ARTIFACT"
 
       - name: Upload artifact
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'

@@ -1,6 +1,10 @@
 <meta property="og:url" content="{{ .Permalink }}">
 
-{{- with or site.Title site.Params.title | plainify }}
+{{- $siteTitle := or site.Title site.Params.title }}
+{{- if partial "is-strategic-reprint.html" . }}
+  {{- $siteTitle = (partial "strategic-site-metadata.html" .).title }}
+{{- end }}
+{{- with $siteTitle | plainify }}
   <meta property="og:site_name" content="{{ . }}">
 {{- end }}
 

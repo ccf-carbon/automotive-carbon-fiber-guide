@@ -20,7 +20,7 @@ from urllib.parse import urlsplit
 PROJECT = Path(__file__).resolve().parents[1]
 PRIVATE = PROJECT / 'docs/private-drafts'
 CHINA = timezone(timedelta(hours=8))
-ORIGIN = 'https://github.com/chuichuifeng-carbon/automotive-carbon-fiber-guide.git'
+ORIGIN = 'https://github.com/ccf-carbon/automotive-carbon-fiber-guide.git'
 
 
 def run(*args, env=None):

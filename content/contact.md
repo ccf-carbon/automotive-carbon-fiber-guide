@@ -2,11 +2,11 @@
 title: "Contact CCF: Prepare a Carbon Fiber Parts Inquiry"
 description: "Contact the official ccfrp.com team for catalog, wholesale or OEM/ODM inquiries. Include the vehicle, product reference, quantity and destination."
 date: 2026-09-25
-lastmod: 2026-10-16
+lastmod: 2026-12-07
 draft: false
 ---
 
-**For catalog, wholesale, private-label and OEM/ODM inquiries, contact CCF through [ccfrp.com](https://ccfrp.com/contact/).** Include vehicle, product reference, quantity and destination so the team can identify what needs review.
+Include the vehicle, product reference, quantity and destination when you contact CCF about catalog, wholesale, private-label or OEM/ODM work.
 
 ## Choose a contact method
 
@@ -14,7 +14,7 @@ draft: false
 - **Email:** [info@ccfrp.com](mailto:info@ccfrp.com?subject=Automotive%20carbon%20fiber%20B2B%20inquiry).
 - **WhatsApp:** [+86 134 2769 0360](https://wa.me/8613427690360?text=Hello%20CCF%2C%20I%20am%20sourcing%20automotive%20carbon%20fiber%20parts.%20Vehicle%3A%20%20Product%3A%20%20Quantity%3A%20%20Destination%3A).
 
-Business hours: Monday–Friday, 09:00–18:00 China time (UTC+8). Response timing depends on the inquiry and required technical review.
+For ongoing distribution, see [CCF’s channel partner program](https://ccfrp.com/grow/channel-partners/).
 
 ## Copy this inquiry template
 

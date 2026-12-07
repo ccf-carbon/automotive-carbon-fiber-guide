@@ -1,6 +1,6 @@
 ---
-title: "Automotive Carbon Fiber Buying Guides for B2B Buyers"
-description: "Find sourcing guides for overseas distributors, shops and brands: supplier verification, MOQ, sample inspection, fitment, OEM/ODM and import planning."
+title: "Automotive Carbon Fiber Guides by Topic"
+description: "Browse automotive carbon fiber guides on materials, manufacturing, quality and fitment, vehicle applications, sourcing, wholesale procurement and OEM/ODM development."
 aliases: ["/posts/page/1/", "/posts/page/2/"]
 ---
 

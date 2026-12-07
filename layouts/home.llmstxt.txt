@@ -1,0 +1,31 @@
+# Automotive Carbon Fiber Knowledge Hub
+
+> CCF's English technical guides for automotive aftermarket brands, wholesalers, distributors, performance shops, importers and OEM/ODM buyers.
+
+CCF is the B2B brand of Guangzhou Chui Chui Feng Automotive Products Co., Ltd., an automotive carbon fiber parts manufacturer headquartered in Guangzhou with production based in Qingyuan, Guangdong, China. The publisher covers construction, manufacturing, quality control, fitment and procurement from a manufacturer's perspective.
+
+## Knowledge topics
+
+{{ $directory := (site.GetPage "/posts").Permalink -}}
+{{ range hugo.Data.buyer_topics -}}
+- [{{ .title }}]({{ $directory }}#{{ .id }})
+{{ end }}
+## Selected guides
+
+{{ range hugo.Data.buyer_topics -}}
+{{ with site.GetPage (printf "/posts/%s" (index .guides 0)) -}}
+- [{{ .Title }}]({{ .Permalink }})
+{{ end -}}
+{{ end -}}
+{{ with site.GetPage "/about" -}}
+- [About CCF and its publishing approach]({{ .Permalink }})
+{{ end }}
+## Official CCF website and services
+
+- [Official B2B website](https://ccfrp.com/)
+- [Product catalogs](https://ccfrp.com/catalogs/)
+- [Company and manufacturing process](https://ccfrp.com/about/)
+- [OEM/ODM development](https://ccfrp.com/grow/oem-odm/)
+- [Wholesale supply](https://ccfrp.com/grow/wholesale/)
+- [Channel partner program](https://ccfrp.com/grow/channel-partners/)
+- [Contact and inquiries](https://ccfrp.com/contact/)
