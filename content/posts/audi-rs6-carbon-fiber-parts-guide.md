@@ -1,15 +1,15 @@
 ---
-title: "Audi RS6 Carbon Fiber Parts Guide: Selecting a Wholesale Range Your Shop Can Fit"
-description: "Choose Audi RS6 carbon fiber parts by generation, bumper and installation: front lips, side skirts, diffusers, roof spoilers, sample checks and shipping costs."
+title: "Audi RS6 Carbon Fiber Parts: Fitment and Stock Selection"
+description: "Select RS6 front lips, skirts, diffusers and roof spoilers by generation, bumper and exhaust. Verify a complete sample before stocking."
 keywords: ["Audi RS6 carbon fiber parts", "RS6 carbon fiber", "RS6 carbon fiber front lip", "RS6 carbon fiber diffuser", "Audi RS6 carbon fiber wholesale"]
 date: 2026-10-31T00:00:00+08:00
 draft: false
-relatedGuides: ["carbon-fiber-sample-evaluation", "how-to-choose-a-carbon-fiber-parts-supplier", "carbon-fiber-mirror-caps-overlay-vs-replacement-wholesale"]
+relatedGuides: ["how-automotive-carbon-fiber-fitment-is-tested", "carbon-fiber-sample-evaluation", "automotive-carbon-fiber-wholesale-guide"]
 ---
 
-An Audi RS6 customer may want a restrained carbon lip and roof spoiler, or a complete lower-body package with a different diffuser. A distributor can find photographs for both in minutes. Turning those images into a saleable order takes more work: the generation, current bumper, exhaust and supplied pieces must agree.
-
 **Choose Audi RS6 carbon fiber parts around a verified vehicle application and a complete installation scope.** For a first wholesale order, a few products your shop can identify and fit are more useful than several similar styles with uncertain contents. The right range comes from your customer inquiries and sample results, not from a supplier's most dramatic build photograph.
+
+An Audi RS6 customer may want a restrained carbon lip and roof spoiler, or a complete lower-body package with a different diffuser. A distributor can find photographs for both in minutes. Turning those images into a saleable order takes more work: the generation, current bumper, exhaust and supplied pieces must agree.
 
 ## Put the generation on the purchase order
 
@@ -17,9 +17,11 @@ Do not order against “RS6 Avant” alone. Record the generation, production de
 
 Within a generation, distinguish the vehicle as built from the vehicle now in the workshop. A replacement bumper, aftermarket exhaust or earlier carbon installation can change the interface. Photograph those areas before requesting the part.
 
-Use [CCF's vehicle directory](https://ccfrp.com/vehicles/) to start the application inquiry. Its published coverage is a route to product identification, not proof that a particular RS6 component is currently stocked. Ask for the actual reference and supported application before listing it for sale.
+Use [CCF’s Audi model catalogs](https://ccfrp.com/vehicles/audi/) to start the application inquiry. Its published coverage is a route to product identification, not proof that a particular RS6 component is currently stocked. Ask for the actual reference and supported application before listing it for sale.
 
 Registration year alone can be a poor way to resolve production changes across markets. Where the application is uncertain, obtain appropriate vehicle-specific information and have the supplier identify the version it has evaluated.
+
+Before listing a part for both C7 and C8, build one application record per generation, bumper and exhaust configuration. Record whether the sample sits on original trim or replaces it, then carry those exclusions into the dealer catalog.
 
 ## Select parts by the job, rather than by a complete-car image
 
@@ -124,29 +126,3 @@ Only when the quotation itemizes them. Identify the diffuser and exhaust scope s
 ### Can I order a complete carbon package?
 
 Request an itemized proposal for the actual car. A package name or demonstration image does not define its contents, availability or installation requirements.
-
-## Explore this topic on CCF
-
-### Product references and application guides
-
-- [Audi RS Q8 Carbon Fiber Mirror Caps: Overlay or Replacement for Your Shop?](https://ccfrp.com/audi-rs-q8-carbon-fiber-mirror-caps-overlay-or-replacement-for-your-shop/)
-- [Carbon Fiber Parts for Lowered Cars: Clearance Checks Before a Shop Quotes](https://ccfrp.com/carbon-fiber-front-lip-clearance-lowered-cars/)
-- [Audi RS7 Carbon Fiber Rear Diffusers: Bumper and Exhaust Fitment](https://ccfrp.com/audi-rs7-carbon-fiber-diffuser-fitment/)
-- [Audi C8 A6/S6 Carbon Spoilers: What Dealers Should Send to the Installer](https://ccfrp.com/audi-c8-spoiler-dealer-installation-handover/)
-
-### Related technical and buying guides
-
-- [Audi RS6 Carbon Fiber Parts: A Workshop Fitment and Selection Guide](https://ccfrp.com/audi-rs6-carbon-fiber-parts-fitment/)
-- [Audi RS6 Carbon Fiber Roof Spoilers: Choosing the Correct Rear Piece](https://ccfrp.com/audi-rs6-carbon-fiber-roof-spoilers-choosing-the-correct-rear-piece/)
-- [Building a BMW Carbon Fiber Product Range: A Distributor’s Planning Guide](https://ccfrp.com/bmw-carbon-fiber-parts-wholesale-guide/)
-- [How to Plan a Test-Fit Vehicle Session for a Custom Carbon Fiber Project](https://ccfrp.com/carbon-fiber-prototype-test-fit-vehicle/)
-- [How to Choose a Carbon Fiber Parts Supplier for Your Shop or Dealership](https://ccfrp.com/choose-carbon-fiber-parts-supplier-dealers/)
-- [Forged or Woven Carbon: How to Choose a Finish for a Private-Label Range](https://ccfrp.com/forged-vs-woven-carbon-fiber-car-parts/)
-- [McLaren Artura Carbon Fiber Rear Wing or Ducktail: What Should a Shop Compare?](https://ccfrp.com/mclaren-artura-carbon-fiber-rear-wing-or-ducktail-what-should-a-shop-compare/)
-- [McLaren GT Carbon Fiber Front Lips and Diffusers: A Shop’s Version Checklist](https://ccfrp.com/mclaren-gt-carbon-fiber-front-lips-and-diffusers-a-shop-s-version-checklist/)
-
-### Continue reading on this blog
-
-- [BMW G82 M4 Carbon Fiber Parts Guide: Choosing Parts for a Coupe Build]({{< relref "posts/bmw-g82-m4-carbon-fiber-parts-guide.md" >}})
-- [Carbon Fiber Mirror Caps: Should Your Shop Stock Overlays or Replacements?]({{< relref "posts/carbon-fiber-mirror-caps-overlay-vs-replacement-wholesale.md" >}})
-- [Carbon Fiber Sample Inspection Checklist Before a Bulk Order]({{< relref "posts/carbon-fiber-sample-evaluation.md" >}})

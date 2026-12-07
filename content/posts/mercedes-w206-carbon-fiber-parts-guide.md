@@ -1,15 +1,15 @@
 ---
-title: "Mercedes-Benz W206 Carbon Fiber Parts Guide: AMG Line, Fitment and Wholesale Buying"
-description: "Choose W206 carbon fiber parts by actual bumper and body: front lips, diffusers, spoilers and mirror caps, with AMG Line, C43/C63 and wholesale sourcing checks."
+title: "Mercedes W206 Carbon Fiber Parts: Bumper and Body Fitment"
+description: "Check W206 front lips, diffusers, spoilers and mirror caps against the actual C-Class bumper, body and equipment before quoting."
 keywords: ["W206 carbon fiber parts", "Mercedes W206 carbon fiber", "W206 carbon fiber front lip", "W206 carbon fiber diffuser", "W206 AMG Line carbon fiber parts"]
 date: 2026-10-29T00:00:00+08:00
 draft: false
-relatedGuides: ["carbon-fiber-mirror-caps-overlay-vs-replacement-wholesale", "carbon-fiber-sample-evaluation", "how-to-choose-a-carbon-fiber-parts-supplier"]
+relatedGuides: ["how-automotive-carbon-fiber-fitment-is-tested", "carbon-fiber-sample-evaluation", "porsche-992-carbon-fiber-parts-guide"]
 ---
 
-A customer asks for a carbon fiber front lip for a W206 C-Class “with the AMG bumper.” Before quoting, find out what that means. It could describe the car's factory styling package, a bumper fitted later, or the appearance the customer wants to create. Those are different starting points for a parts order.
-
 **Buy W206 carbon fiber parts for the actual body and mounting interface, with the styling package and any modifications identified.** AMG Line, Mercedes-AMG C43 and Mercedes-AMG C63 should remain separate descriptions in an inquiry. A shared C-Class name does not establish that their front lips, skirts or rear trim interchange.
+
+A customer asks for a carbon fiber front lip for a W206 C-Class “with the AMG bumper.” Before quoting, find out what that means. It could describe the car's factory styling package, a bumper fitted later, or the appearance the customer wants to create. Those are different starting points for a parts order.
 
 For a tuning shop, the first useful product decision is whether the customer wants carbon additions to the current car or a larger exterior conversion. That choice determines the parts, installation work and information needed from the supplier.
 
@@ -41,6 +41,8 @@ Carbon trim, a lip-and-skirt package and an AMG-style body conversion may share 
 | C63-inspired exterior conversion | A separately scoped bodywork project | Every changed panel, adjacent trim, equipment interface and installation requirement |
 
 The last row should not be sold as a lip upgrade. If the desired result depends on another bumper, the bumper and its associated work belong in the proposal before the customer approves a total.
+
+For a W206 quote, record the body style, equipment, current bumper photos and any conversion as separate fields. Ask which mounting interfaces the product listing assumes. Show exclusions in the line item before purchasing a sample.
 
 ## Front lips: AMG-style is not a mounting specification
 
@@ -131,29 +133,3 @@ A sedan listing does not establish Estate compatibility. State the actual body s
 ### Can CCF supply a complete W206 carbon fiber package?
 
 Ask CCF to review the exact vehicle and requested products. The public pages reviewed for this guide do not explicitly identify a W206-specific catalog or establish complete-package availability. A useful quotation must list the parts it actually covers.
-
-## Explore this topic on CCF
-
-### Product references and application guides
-
-- [Mercedes C43 and C63 Carbon Fiber Side Skirts: Coupe and Sedan Ordering Checks](https://ccfrp.com/mercedes-c43-and-c63-carbon-fiber-side-skirts-coupe-and-sedan-ordering-checks/)
-- [BMW G80 M3 and G82 M4 Carbon Fiber Spoilers: Matching the Trunk and Mounting Style](https://ccfrp.com/g80-g82-carbon-spoiler-trunk-mounting-fitment/)
-- [Audi RS7 Carbon Fiber Rear Diffusers: Bumper and Exhaust Fitment](https://ccfrp.com/audi-rs7-carbon-fiber-diffuser-fitment/)
-- [Front Lip vs Splitter: Differences, Fitment and Daily Use](https://ccfrp.com/front-lip-vs-splitter-buying-guide/)
-
-### Related technical and buying guides
-
-- [Mercedes-Benz Carbon Fiber Parts: Customer Installation Feedback and Pre-Order Checks](https://ccfrp.com/mercedes-carbon-fiber-customer-installation-feedback/)
-- [Mercedes W463 Carbon Fiber Parts: Model-Year and Body-Version Checklist](https://ccfrp.com/mercedes-w463-carbon-fiber-parts-fitment/)
-- [Audi RS3 Carbon Diffusers: 8V/8Y Fitment and LED Options](https://ccfrp.com/audi-rs3-carbon-fiber-diffusers-led-and-non-led-options-explained/)
-- [Audi RS6 Carbon Fiber Parts: A Workshop Fitment and Selection Guide](https://ccfrp.com/audi-rs6-carbon-fiber-parts-fitment/)
-- [BMW G22, G23 and G26 Carbon Fiber Parts: Verify Fitment Before Ordering](https://ccfrp.com/bmw-g22-g23-g26-carbon-fiber-fitment/)
-- [Reordering Carbon Fiber Parts: Keeping Finish, Fitment and Hardware Consistent](https://ccfrp.com/carbon-fiber-parts-wholesale-reorders/)
-- [BMW M3 and M4 LCI Carbon Fiber Parts: How Shops Should Verify Carryover Fitment](https://ccfrp.com/g80-g82-lci-carbon-fiber-fitment-checks/)
-- [Mercedes-AMG A35/A45 W177 Carbon Fiber Front Lips: A Shop’s Selection Guide](https://ccfrp.com/mercedes-amg-a35-a45-w177-carbon-fiber-front-lips-a-shop-s-selection-guide/)
-
-### Continue reading on this blog
-
-- [BMW G80 M3 Carbon Fiber Parts Guide: Products, Fitment and Wholesale Buying]({{< relref "posts/bmw-g80-m3-carbon-fiber-parts-guide.md" >}})
-- [BMW G80/G82 Carbon Fiber Rear Diffuser Fitment: Exhaust Openings, Clips and Test Fitting]({{< relref "posts/carbon-fiber-prototype-release-scope.md" >}})
-- [BMW G80 M3 vs G82 M4 Carbon Fiber Side Skirts: Fitment, Pairs and Wholesale SKUs]({{< relref "posts/carbon-fiber-purchase-order-units.md" >}})

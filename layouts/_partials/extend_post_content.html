@@ -1,4 +1,4 @@
-{{ if eq .Section "posts" }}
+{{ if eq .Section "posts" }}{{ if partial "is-strategic-reprint.html" . }}
 <aside class="buyer-resources post-content" aria-label="Related buying resources">
   <h2>Continue your buying research</h2>
   <ul>
@@ -42,4 +42,17 @@
   <p><a class="buyer-cta" href="{{ printf "%s?%s" $target $query | safeURL }}">{{ if eq $target "https://ccfrp.com/contact/" }}Send your requirement to CCF{{ else }}Continue on ccfrp.com →{{ end }}</a></p>
   <p><a href="{{ printf "https://wa.me/8613427690360?%s" (querify "text" (printf "Hello CCF, I read your guide: %s. Vehicle: [please add]. Product: [please add]. Quantity: [please add]. Destination: [please add]." .Title)) | safeURL }}">Ask on WhatsApp</a> · <a href="mailto:info@ccfrp.com">info@ccfrp.com</a></p>
 </aside>
+{{ else }}
+{{ with .Params.relatedGuides }}
+<aside class="buyer-resources post-content" aria-label="Related guides">
+  <h2>Related guides</h2>
+  <ul>
+  {{ range . }}
+    {{ with site.GetPage (printf "posts/%s" .) }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{ end }}
+  {{ end }}
+  </ul>
+</aside>
 {{ end }}
+{{ end }}{{ end }}

@@ -1,14 +1,14 @@
 ---
 title: "7 Questions to Ask a Carbon Fiber Supplier Before Ordering"
-description: "Copy seven supplier questions covering company identity, tooling, fitment, inspection, payment, packaging and defect claims for automotive carbon fiber orders."
+description: "Ask for written answers about the seller, revisions, fitment, inspection, payment, packing and nonconforming carbon fiber parts."
 keywords: ["questions to ask carbon fiber supplier", "carbon fiber supplier verification", "what to ask a supplier before ordering", "carbon fiber factory audit", "carbon fiber parts B2B sourcing", "supplier red flags carbon fiber"]
 date: 2026-10-13
 draft: false
 cover:
   image: "/automotive-carbon-fiber-guide/images/posts/carbon-fiber-supplier-cover.jpg"
-  alt: "Carbon fiber factory workshop with autoclave and lay-up station — supplier verification scene"
-lastmod: 2026-10-16
-relatedGuides: ["how-to-find-a-reliable-automotive-carbon-fiber-manufacturer", "carbon-fiber-sample-evaluation", "how-to-import-carbon-fiber-car-parts-from-china"]
+  alt: "Exterior of a multistory building with yellow facade panels"
+lastmod: 2026-12-07
+relatedGuides: ["how-to-find-a-reliable-automotive-carbon-fiber-manufacturer", "how-to-choose-a-carbon-fiber-parts-supplier", "how-to-source-automotive-parts-from-china"]
 ---
 
 **Ask for order-specific evidence before paying for a carbon fiber order.** A factory label, polished quotation or low price cannot replace documented identity, specifications and acceptance terms. These seven questions help buyers turn a conversation into a reviewable purchasing record.
@@ -66,6 +66,8 @@ Do not assume installation labor, consequential losses or return transport are c
 | Statements conflict with documents or the sample | Resolve the discrepancy before increasing exposure |
 | The offer cannot meet a required condition | Change the scope or choose another offer |
 
+Assign each answer an evidence item and an owner before ordering. When the supplier cannot provide a record, agree on a sample test, written exception or hold. Keep that decision with the purchase file so it can be checked again before a reorder.
+
 ## Frequently asked questions
 
 ### Must a reliable supplier accept 30/70 payment terms?
@@ -79,29 +81,3 @@ No. Verify its scope and validity, then inspect the actual product against the a
 ### Can repeat orders skip qualification?
 
 Retain controls for new SKUs, changed tooling, construction, sites or packaging. Repeat supply history is useful evidence, but it does not verify an untested revision.
-
-## Explore this topic on CCF
-
-### Product references and application guides
-
-- [How to Review Adhesive Compatibility Before Installing Carbon Fiber Trim](https://ccfrp.com/adhesive-for-carbon-fiber-trim/)
-- [Carbon Fiber Parts for Lowered Cars: Clearance Checks Before a Shop Quotes](https://ccfrp.com/carbon-fiber-front-lip-clearance-lowered-cars/)
-- [Carbon Fiber Hood Struts, Latches and Pins: What Shops Must Confirm Before Ordering](https://ccfrp.com/carbon-fiber-hood-struts-latches-pins/)
-- [How to Verify Carbon Fiber Weight-Saving Claims Before Advertising Them](https://ccfrp.com/carbon-fiber-hood-weight-comparison/)
-
-### Related technical and buying guides
-
-- [How to Review a Carbon Fiber Sample Remotely Before Ordering](https://ccfrp.com/remote-carbon-fiber-sample-review/)
-- [How to Choose a Carbon Fiber Parts Supplier for Your Shop or Dealership](https://ccfrp.com/choose-carbon-fiber-parts-supplier-dealers/)
-- [How to Choose an Automotive Carbon Fiber Parts Supplier: A B2B Buyer’s Guide](https://ccfrp.com/how-to-choose-a-carbon-fiber-parts-supplier/)
-- [Audi R8 Carbon Fiber Exterior Parts: What to Confirm Before Ordering](https://ccfrp.com/audi-r8-carbon-fiber-parts-fitment/)
-- [How to Verify Vehicle Fitment Before Fulfilling a Carbon Fiber Parts Order](https://ccfrp.com/carbon-fiber-parts-fitment-verification/)
-- [How to Verify Carbon Fiber Fitment Reviews Before Placing a Wholesale Order](https://ccfrp.com/verify-carbon-fiber-fitment-reviews/)
-- [Canton Fair Carbon Fiber Sourcing: Plan Your Supplier Meetings Before Leaving Guangzhou](https://ccfrp.com/canton-fair-carbon-fiber-sourcing-trip-plan/)
-- [Carbon Fiber Distributor Agreements: Questions Before Partnering](https://ccfrp.com/carbon-fiber-dealer-channel-agreement-questions/)
-
-### Continue reading on this blog
-
-- [Choose a Carbon Fiber Parts Supplier: B2B Comparison Checklist]({{< relref "posts/how-to-choose-a-carbon-fiber-parts-supplier.md" >}})
-- [Carbon Fiber Sample Inspection Checklist Before a Bulk Order]({{< relref "posts/carbon-fiber-sample-evaluation.md" >}})
-- [Verify a Carbon Fiber Manufacturer: Factory & Process Checklist]({{< relref "posts/how-to-find-a-reliable-automotive-carbon-fiber-manufacturer.md" >}})

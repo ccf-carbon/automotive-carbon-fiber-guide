@@ -1,14 +1,14 @@
 ---
 title: "Carbon Fiber Parts MOQ: Samples, Catalog Orders & Custom Tooling"
-description: "Understand SKU-level MOQ, sample orders, tooling charges and quantity price breaks before buying automotive carbon fiber parts wholesale."
+description: "Clarify minimum quantities by SKU, finish and sales unit. Separate sample, catalog, packaging and tooling commitments before comparing quotes."
 keywords: ["carbon fiber MOQ", "minimum order quantity carbon fiber", "carbon fiber wholesale MOQ", "automotive carbon fiber MOQ", "carbon fiber parts minimum order", "MOQ carbon fiber China"]
 date: 2026-10-09
 draft: false
 cover:
   image: "/automotive-carbon-fiber-guide/images/posts/carbon-fiber-moq-cover.jpg"
-  alt: "Glossy carbon fiber car spoiler close-up showing weave pattern and clear coat"
-lastmod: 2026-10-16
-relatedGuides: ["automotive-carbon-fiber-wholesale-guide", "carbon-fiber-sample-evaluation", "automotive-carbon-fiber-oem-odm-complete-guide"]
+  alt: "Close-up of a glossy woven carbon automotive part"
+lastmod: 2026-12-07
+relatedGuides: ["automotive-carbon-fiber-wholesale-guide", "private-label-carbon-fiber-parts-explained", "how-to-choose-a-carbon-fiber-parts-supplier"]
 ---
 
 **There is no universal MOQ for automotive carbon fiber parts.** Confirm the minimum for the exact SKU, construction, finish and order type. A catalog sample, repeat production run and new-tooling project have different cost structures. A low minimum is useful only if the sample, landed cost and replenishment plan work for your business.
@@ -30,6 +30,8 @@ These are quotation questions, not a published CCF price or MOQ schedule. Raw fa
 Mirror covers and side skirts may be supplied as pairs. A body kit can contain several components with different replacement requirements. Record the unit of measure on both the quotation and purchase order. Ask whether left and right replacement parts can be ordered separately.
 
 For a first order, request a [sample evaluation]({{< relref "posts/carbon-fiber-sample-evaluation.md" >}}) before committing to a larger batch. A supplier accepting one sample does not necessarily accept the same quantity at production pricing.
+
+Ask for minimums by base part, finish and packaging line. When a supplier gives a combined order minimum, record which variants can be pooled and which must meet their own minimum. Convert all prices to the same saleable unit before comparing quotes.
 
 ## Compare tooling and production separately
 
@@ -66,29 +68,3 @@ Potentially. Confirm the manufacturer's catalog-order terms and sample availabil
 ### What should I do if the minimum exceeds my demand?
 
 Ask about a paid sample, available stock, mixed-SKU orders or a different replenishment schedule. If none works, defer the SKU rather than buying inventory only to reach a price break.
-
-## Explore this topic on CCF
-
-### Product references and application guides
-
-- [How to Specify Heat-Exposure Requirements for Custom Carbon Fiber Trim](https://ccfrp.com/carbon-fiber-engine-bay-heat-resistance-requirements/)
-- [G-Class Carbon Roof Accessories: Separate Trim Orders from Lighting Projects](https://ccfrp.com/g-class-carbon-roof-trim-lighting-order-scope/)
-- [Supra Front Lip Orders: Workshop Handover | CCF](https://ccfrp.com/supra-front-lip-workshop-order-handover/)
-- [Audi C8 A6/S6 Carbon Spoilers: What Dealers Should Send to the Installer](https://ccfrp.com/audi-c8-spoiler-dealer-installation-handover/)
-
-### Related technical and buying guides
-
-- [Wholesale Carbon Fiber Parts: Samples, MOQ and Mixed-Model Orders](https://ccfrp.com/wholesale-carbon-fiber-parts-samples-moq-and-mixed-model-orders/)
-- [How to Reduce Tooling Risks in Custom Carbon Fiber Manufacturing](https://ccfrp.com/carbon-fiber-tooling-risk-reduction/)
-- [BMW Carbon Fiber Parts Fitment Data: Building a Dealer Catalog That Reduces Wrong Orders](https://ccfrp.com/bmw-carbon-fiber-parts-fitment-data-dealers/)
-- [Carbon Fiber Tooling Projects: What Buyers Should Clarify About Mold Ownership and Changes](https://ccfrp.com/carbon-fiber-tooling-mold-ownership-questions/)
-- [OEM Carbon Fiber Parts: What to Send Your Manufacturer for Feasibility Review](https://ccfrp.com/custom-carbon-fiber-feasibility-brief/)
-- [How to Choose an OEM Carbon Fiber Manufacturer for Custom Projects](https://ccfrp.com/how-to-choose-oem-carbon-fiber-parts-manufacturer/)
-- [Carbon Fiber Dropshipping for Dealers: What to Confirm Before Taking Customer Orders](https://ccfrp.com/carbon-fiber-parts-dropshipping-dealer-checklist/)
-- [How to Plan a Test-Fit Vehicle Session for a Custom Carbon Fiber Project](https://ccfrp.com/carbon-fiber-prototype-test-fit-vehicle/)
-
-### Continue reading on this blog
-
-- [Custom Carbon Fiber Front Lip Manufacturing: From Reference Photo to Tooling]({{< relref "posts/carbon-fiber-photo-development-brief.md" >}})
-- [Carbon Fiber OEM & ODM: RFQ, Tooling and Approval Guide]({{< relref "posts/automotive-carbon-fiber-oem-odm-complete-guide.md" >}})
-- [Top 10 Custom Carbon Fiber Car Parts Manufacturers Worldwide]({{< relref "posts/custom-carbon-fiber-car-parts-manufacturers-worldwide.md" >}})

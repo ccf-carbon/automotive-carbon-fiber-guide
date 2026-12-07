@@ -1,14 +1,14 @@
 ---
-title: "Import Carbon Fiber Car Parts from China: B2B Buyer Checklist"
-description: "Plan carbon fiber parts imports with a 12-step checklist covering specifications, sample approval, shipping terms, customs review and total landed cost."
+title: "Importing Carbon Fiber Car Parts from China: B2B Checklist"
+description: "Prepare carbon fiber imports with a 12-step workflow for approvals, shipping terms, customs review, landed cost and receiving evidence."
 keywords: ["import carbon fiber car parts", "automotive parts sourcing China", "carbon fiber landed cost", "carbon fiber shipping"]
 date: 2026-10-12
 draft: false
 cover:
   image: "/automotive-carbon-fiber-guide/images/posts/carbon-fiber-import-cover.jpg"
-  alt: "Import logistics container ship and carbon fiber car parts for overseas shipping"
-lastmod: 2026-10-16
-relatedGuides: ["carbon-fiber-moq-guide", "carbon-fiber-sample-evaluation", "automotive-carbon-fiber-wholesale-guide"]
+  alt: "Stacked shipping containers at a freight terminal"
+lastmod: 2026-12-07
+relatedGuides: ["how-to-source-automotive-parts-from-china", "automotive-carbon-fiber-wholesale-guide", "carbon-fiber-fitment-hidden-cost"]
 ---
 
 **Plan the product, acceptance process and import responsibilities before paying for production.** For automotive carbon fiber parts, vehicle fitment and packaging can matter as much as unit price. Customs classification and charges depend on the actual article, origin, destination and entry date; a material name alone is not enough to determine them.
@@ -52,6 +52,8 @@ Include goods, tooling allocation, export packing, inspection, origin handling, 
 
 **Illustrative calculation, not a tariff or freight quote:** goods $4,000 + packing/inspection $300 + transport/handling $900 + broker-confirmed import charges $600 + final delivery $200 = $6,000 cash outlay. If 20 units are saleable, that is $300 per saleable unit before selling expenses. Replace every input with your own quotation.
 
+Before booking freight, reconcile the cartons and quantities across the purchase order, commercial invoice and packing list. Give the broker the construction and end-use description for the actual goods. Record differences before the shipment leaves, while the supplier can still verify the contents.
+
 ## Receiving and claims checklist
 
 - Photograph outer packaging and labels before opening.
@@ -75,29 +77,3 @@ Qualify the [sample]({{< relref "posts/carbon-fiber-sample-evaluation.md" >}}) f
 ### Is the supplier's inspection a product approval for my market?
 
 No. Confirm applicable product, installation and market requirements separately. Inspection checks the agreed scope; it does not create regulatory approval.
-
-## Explore this topic on CCF
-
-### Product references and application guides
-
-- [Where Do Carbon Fiber Car Parts Stores Source Their Products? A 2026 B2B Buying Guide](https://ccfrp.com/where-carbon-fiber-car-parts-stores-source-products/)
-- [How to Review Adhesive Compatibility Before Installing Carbon Fiber Trim](https://ccfrp.com/adhesive-for-carbon-fiber-trim/)
-- [Audi C8 A6/S6 Carbon Spoilers: What Dealers Should Send to the Installer](https://ccfrp.com/audi-c8-spoiler-dealer-installation-handover/)
-- [How to Specify Heat-Exposure Requirements for Custom Carbon Fiber Trim](https://ccfrp.com/carbon-fiber-engine-bay-heat-resistance-requirements/)
-
-### Related technical and buying guides
-
-- [Shipping Carbon Fiber Car Parts from China to Europe: Costs, Customs and Delivery](https://ccfrp.com/shipping-carbon-fiber-car-parts-china-europe/)
-- [Carbon Parts Installation Documents: A Buyer-to-Workshop Checklist](https://ccfrp.com/carbon-parts-installation-document-checklist/)
-- [How to Choose an Automotive Carbon Fiber Parts Supplier: A B2B Buyer’s Guide](https://ccfrp.com/how-to-choose-a-carbon-fiber-parts-supplier/)
-- [Carbon Fiber Packing Lists: How Dealers Match Cartons to Customer Jobs](https://ccfrp.com/carbon-fiber-packing-list-dealer-checklist/)
-- [How to Decide Whether a Damaged Carbon Fiber Part Needs Repair Assessment or Replacement](https://ccfrp.com/carbon-fiber-car-part-repair-or-replacement/)
-- [How to Prepare for an Automotive Carbon Fiber Factory Visit](https://ccfrp.com/carbon-fiber-factory-visit-checklist/)
-- [Carbon Fiber Dropshipping for Dealers: What to Confirm Before Taking Customer Orders](https://ccfrp.com/carbon-fiber-parts-dropshipping-dealer-checklist/)
-- [Forged or Woven Carbon: How to Choose a Finish for a Private-Label Range](https://ccfrp.com/forged-vs-woven-carbon-fiber-car-parts/)
-
-### Continue reading on this blog
-
-- [Choose a Carbon Fiber Parts Supplier: B2B Comparison Checklist]({{< relref "posts/how-to-choose-a-carbon-fiber-parts-supplier.md" >}})
-- [Start a Carbon Fiber Parts Business: B2B Launch Checklist]({{< relref "posts/how-to-start-carbon-fiber-automotive-parts-business.md" >}})
-- [CCF Carbon Fiber: Company, Factory & B2B Buyer Verification]({{< relref "posts/about-ccf-automotive-carbon-fiber-manufacturer.md" >}})

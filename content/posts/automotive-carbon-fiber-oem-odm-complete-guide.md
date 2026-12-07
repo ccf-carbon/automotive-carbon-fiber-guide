@@ -1,14 +1,16 @@
 ---
 title: "Carbon Fiber OEM & ODM: RFQ, Tooling and Approval Guide"
-description: "Prepare an automotive carbon fiber OEM/ODM project with a clear RFQ, tooling terms, prototype acceptance and production release milestones."
+description: "Define design responsibilities, tooling deliverables, prototype acceptance and production release in a custom automotive carbon fiber RFQ."
 keywords: ["automotive carbon fiber OEM", "carbon fiber ODM", "automotive carbon fiber manufacturer", "carbon fiber private label", "carbon fiber parts OEM", "carbon fiber parts ODM", "automotive aftermarket supplier", "carbon fiber manufacturer"]
 date: 2026-09-26
 draft: false
-lastmod: 2026-10-16
-relatedGuides: ["questions-to-ask-carbon-fiber-supplier", "carbon-fiber-sample-evaluation", "carbon-fiber-moq-guide"]
+lastmod: 2026-12-07
+relatedGuides: ["carbon-fiber-photo-development-brief", "private-label-carbon-fiber-parts-explained", "about-ccf-automotive-carbon-fiber-manufacturer"]
 ---
 
 **Begin a custom carbon fiber project with a feasibility brief and written approval gates.** Separate development costs from production pricing, and define who designs, verifies and approves each deliverable. OEM and ODM labels vary; the agreement controls the actual scope.
+
+Tie each approval to a document or physical reference that both parties can identify. If the prototype uses temporary tooling or a different trim process, record which results must be verified on the first part made with the production process.
 
 ## Catalog, private label or new development?
 
@@ -47,7 +49,7 @@ A tooling fee alone does not establish ownership or exclusivity. Record the agre
 
 Specify the test-fit vehicle or fixture, inspection method and acceptance criteria. Agree whether the buyer, supplier or a third party provides the installation environment. Include mounting, clearances, appearance, hardware and relevant functional/engineering requirements.
 
-Use the [sample inspection checklist]({{< relref "posts/carbon-fiber-sample-evaluation.md" >}}) and CCF's [prototype approval record guidance](https://ccfrp.com/carbon-fiber-prototype-approval-checklist/). Keep appearance approval separate from structural validation and market approval.
+Use the [sample inspection checklist]({{< relref "posts/carbon-fiber-sample-evaluation.md" >}}) and attach the signed decision to the prototype revision. Record appearance approval, structural validation and any required market approvals separately.
 
 ## RFQ template
 
@@ -72,29 +74,3 @@ No. Design rights, tooling ownership and exclusivity are separate matters. Agree
 ### What should be reconfirmed after a design change?
 
 Update the revision, affected interfaces, cost, timing and verification plan. Reapprove the changed scope before the next release.
-
-## Explore this topic on CCF
-
-### Product references and application guides
-
-- [How to Plan an OEM Equipment Transfer to a Carbon Fiber Trunk Lid](https://ccfrp.com/carbon-fiber-trunk-lid-oem-hardware-transfer/)
-- [Aston Martin DB11 Carbon Fiber Body Kits: Comparing Lips, Skirts and Rear Pieces](https://ccfrp.com/aston-martin-db11-carbon-fiber-body-kits-comparing-lips-skirts-and-rear-pieces/)
-- [Audi R8 Carbon Fiber Engine Covers and Bay Panels: What Shops Should Confirm](https://ccfrp.com/audi-r8-carbon-fiber-engine-covers-and-bay-panels-what-shops-should-confirm/)
-- [Audi RS7 Carbon Fiber Rear Diffusers: Bumper and Exhaust Fitment](https://ccfrp.com/audi-rs7-carbon-fiber-diffuser-fitment/)
-
-### Related technical and buying guides
-
-- [Automotive Carbon Fiber OEM & ODM Manufacturing Guide: From Concept to Production](https://ccfrp.com/automotive-carbon-fiber-oem-odm-complete-guide/)
-- [OEM Carbon Fiber Prototype Approval: A Brand’s Checklist](https://ccfrp.com/carbon-fiber-prototype-approval-checklist/)
-- [Carbon Fiber Tooling Projects: What Buyers Should Clarify About Mold Ownership and Changes](https://ccfrp.com/carbon-fiber-tooling-mold-ownership-questions/)
-- [Private-Label Carbon Fiber Parts: A Branding and Packaging Approval Checklist](https://ccfrp.com/private-label-carbon-fiber-packaging-approval/)
-- [How to Prepare 3D Scan Data for a Carbon Fiber Parts RFQ](https://ccfrp.com/3d-scan-data-carbon-fiber-parts-manufacturing/)
-- [How to Reduce Tooling Risks in Custom Carbon Fiber Manufacturing](https://ccfrp.com/carbon-fiber-tooling-risk-reduction/)
-- [OEM Carbon Fiber Parts: What to Send Your Manufacturer for Feasibility Review](https://ccfrp.com/custom-carbon-fiber-feasibility-brief/)
-- [How to Choose an OEM Carbon Fiber Manufacturer for Custom Projects](https://ccfrp.com/how-to-choose-oem-carbon-fiber-parts-manufacturer/)
-
-### Continue reading on this blog
-
-- [Automotive Carbon Fiber Surface Finishing Guide: Gloss, Matte and Clear Coat]({{< relref "posts/automotive-carbon-fiber-surface-finishing-guide.md" >}})
-- [BMW G80 M3 Carbon Fiber Parts Guide: Products, Fitment and Wholesale Buying]({{< relref "posts/bmw-g80-m3-carbon-fiber-parts-guide.md" >}})
-- [Carbon Fiber Parts MOQ: Samples, Catalog Orders & Custom Tooling]({{< relref "posts/carbon-fiber-moq-guide.md" >}})

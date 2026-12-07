@@ -1,10 +1,10 @@
 ---
-title: "BMW G80 M3 / G82 M4 Carbon Fiber Front Lip: Wholesale Price and Fitment Comparison"
-description: "Compare G80 M3 and G82 M4 carbon fiber front lip quotes by construction, bumper interface, one-piece or three-piece design, hardware and packed shipping size."
+title: "BMW G80/G82 Carbon Fiber Front Lips: Fitment and Quote Scope"
+description: "Compare G80/G82 front lips by bumper, one- or three-piece assembly, hardware and clearance. Request a quote for a complete installation."
 date: 2026-10-19T00:00:00+08:00
 draft: false
-relatedGuides: ["how-to-choose-a-carbon-fiber-parts-supplier", "carbon-fiber-fitment-hidden-cost", "automotive-carbon-fiber-wholesale-guide"]
-lastmod: 2026-10-23T00:00:00+08:00
+relatedGuides: ["carbon-fiber-parts-bmw-m3-m4-g80-g82", "carbon-fiber-photo-development-brief", "carbon-fiber-trial-order-cash-budget"]
+lastmod: 2026-12-07
 ---
 
 A BMW G80 M3 carbon fiber front lip can be the right shape in a catalog photograph and still be the wrong purchase for your shop. The quoted price might cover a complete three-section assembly, a single section, or a lip that requires mounting parts your installer has not seen. Another offer may use a different laminate, project farther below the bumper, or arrive in a much larger carton.
@@ -62,6 +62,8 @@ Shipping can reverse a small goods-price advantage. For an arithmetic example on
 
 Obtain packed dimensions and gross weight for the proposed order mix. Ask the carrier or forwarder which actual or dimensional-weight rules apply. Dividing total freight equally by the number of products can understate the share attributable to a long front-lip carton.
 
+Use one scope sheet for both front-lip quotes. Include the number of molded sections, brackets, fastener bags, trim that stays on the car and measured clearance at the intended mounting points. Quote preparation and installation labor against that scope.
+
 ## Inspect a sample before advertising the fitment
 
 Have the installer inspect both ends, the center contact area, mounting features and, where applicable, section joints before permanent attachment. Preserve labels and packaging. Record the bumper configuration used in the test so the result supports a specific application rather than a vague “fits M3/M4” listing.
@@ -69,29 +71,3 @@ Have the installer inspect both ends, the center contact area, mounting features
 Check visible edges under consistent lighting. Photograph finish defects close up and at normal viewing distance. If the sample appears to require trimming or forced alignment, stop and send the evidence to the supplier before changing it; otherwise, the original interface problem becomes harder to assess.
 
 A useful wholesale inquiry is short and concrete: “G80 M3, year and bumper photos attached; reference [selected lip]; complete set required; construction and finish requested; underside photos, hardware list, packed size and sample terms needed.” Send that shortlist through [CCF wholesale purchasing](https://ccfrp.com/grow/wholesale/). It gives the factory something specific to price and gives your installer something specific to evaluate.
-
-## Explore this topic on CCF
-
-### Product references and application guides
-
-- [BMW G80 M3 and G82 M4 Carbon Fiber Spoilers: Matching the Trunk and Mounting Style](https://ccfrp.com/g80-g82-carbon-spoiler-trunk-mounting-fitment/)
-- [BMW G80 M3 vs G82 M4 Carbon Fiber Side Skirts: What Shops Must Confirm](https://ccfrp.com/g80-m3-g82-m4-carbon-fiber-side-skirts-fitment/)
-- [BMW G80/G82 Carbon Fiber Front Lips: One-Piece vs Three-Piece Sourcing and Replacement](https://ccfrp.com/g80-g82-one-piece-three-piece-carbon-front-lip/)
-- [BMW F80/F82 Front Lip Packages: Define Parts, Hardware and Labor Before Ordering](https://ccfrp.com/f80-f82-front-lip-package-installation-scope/)
-
-### Related technical and buying guides
-
-- [BMW M3 and M4 LCI Carbon Fiber Parts: How Shops Should Verify Carryover Fitment](https://ccfrp.com/g80-g82-lci-carbon-fiber-fitment-checks/)
-- [BMW M2, M3 & M4 Carbon Fiber OE Part Number Guide: G87, G80 & G82](https://ccfrp.com/bmw-m2-m3-m4-carbon-fiber-oe-part-numbers/)
-- [10 Carbon Fiber Front Lips for BMW M3 and M4](https://ccfrp.com/carbon-fiber-front-lips-bmw-m3-m4-comparison/)
-- [Quoting a BMW G87 M2 Carbon Fiber Package: Parts, Hardware and Installation Scope](https://ccfrp.com/g87-m2-carbon-fiber-package-wholesale-quote/)
-- [BMW M2, M3 and M4 Carbon Fiber: Build a Better Black Friday Dealer Order](https://ccfrp.com/bmw-m2-m3-m4-black-friday-carbon-fiber/)
-- [BMW M2, M3 and M4 Carbon Fiber Parts: Wholesale Trial Orders](https://ccfrp.com/bmw-m3-m4-m2-carbon-parts-mixed-trial-orders/)
-- [BMW F80 M3 and F82 M4 Carbon Fiber Upgrades: Planning a Customer Build](https://ccfrp.com/bmw-f80-m3-f82-m4-carbon-fiber-build-planning/)
-- [BMW G80/G82 Carbon Fiber Front Bumper Canards — AC-Style](https://ccfrp.com/bmw-g80-g82-carbon-fiber-front-bumper-canards-ac-style/)
-
-### Continue reading on this blog
-
-- [BMW G80 M3 vs G82 M4 Carbon Fiber Side Skirts: Fitment, Pairs and Wholesale SKUs]({{< relref "posts/carbon-fiber-purchase-order-units.md" >}})
-- [BMW M3 G80 & M4 G82/G83 Carbon Fiber Parts: B2B Fitment Checklist]({{< relref "posts/carbon-fiber-parts-bmw-m3-m4-g80-g82.md" >}})
-- [BMW G80/G82 Carbon Fiber Rear Diffuser Fitment: Exhaust Openings, Clips and Test Fitting]({{< relref "posts/carbon-fiber-prototype-release-scope.md" >}})

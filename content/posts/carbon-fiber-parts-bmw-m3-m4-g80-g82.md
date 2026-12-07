@@ -1,17 +1,19 @@
 ---
-title: "BMW M3 G80 & M4 G82/G83 Carbon Fiber Parts: B2B Fitment Checklist"
-description: "Source BMW M3 G80 and M4 G82/G83 carbon fiber parts with a SKU-level checklist for body style, bumper, mounting, construction and test-fit evidence."
+title: "BMW M3 G80 & M4 G82/G83 Carbon Fiber Fitment Checklist"
+description: "Check BMW M3 and M4 carbon fiber fitment by chassis, body, bumper and facelift revision. Record the evidence needed to release an application."
 keywords: ["BMW M3 G80 carbon fiber parts", "BMW M4 G82 carbon fiber", "G80 M3 carbon fiber", "G82 M4 parts", "BMW M4 carbon fiber lip diffuser", "G80 LCI fitment", "G82 carbon fiber buyer guide"]
 date: 2026-10-14
 draft: false
 cover:
   image: "/automotive-carbon-fiber-guide/images/posts/bmw-m3-m4-carbon-cover.jpg"
-  alt: "Black BMW M performance car with carbon fiber front lip and rear wing in a workshop"
-lastmod: 2026-10-16
-relatedGuides: ["dry-vs-wet-carbon-fiber", "carbon-fiber-sample-evaluation", "selling-carbon-fiber-amazon-aces-fitment"]
+  alt: "White BMW sedan driving on a road"
+lastmod: 2026-12-07
+relatedGuides: ["bmw-g80-m3-carbon-fiber-parts-guide", "bmw-g82-m4-carbon-fiber-parts-guide", "how-automotive-carbon-fiber-fitment-is-tested"]
 ---
 
 **Do not order BMW M3/M4 carbon fiber parts by model name alone.** Specify the chassis, body style, production date, bumper configuration and exact component. Compatibility must be confirmed for the SKU and revision being supplied; a broad “M3/M4” listing is not sufficient evidence.
+
+Keep a shared G80/G82/G83 listing only for the combinations supported by the evidence. A useful compatibility record gives the part revision, chassis, body style, bumper or equipment qualifier, and the untested variants. Link single-installation photographs to the corresponding row.
 
 ## Identify the vehicle before selecting a part
 
@@ -73,32 +75,6 @@ Not automatically. Cosmetic appearance, weight change and aerodynamic performanc
 
 ### Where can I check CCF's current applications?
 
-Use the [official vehicle directory on ccfrp.com](https://ccfrp.com/vehicles/) to prepare a shortlist, then ask CCF to confirm the exact SKU, availability and fitment scope for your order.
+Use the [CCF’s BMW model catalogs](https://ccfrp.com/vehicles/bmw/) to prepare a shortlist, then ask CCF to confirm the exact SKU, availability and fitment scope for your order.
 
 BMW model names are used to identify vehicle applications. This guide does not imply affiliation with or approval by the vehicle manufacturer.
-
-## Explore this topic on CCF
-
-### Product references and application guides
-
-- [BMW G80 M3 and G82 M4 Carbon Fiber Spoilers: Matching the Trunk and Mounting Style](https://ccfrp.com/g80-g82-carbon-spoiler-trunk-mounting-fitment/)
-- [BMW G80 M3 vs G82 M4 Carbon Fiber Side Skirts: What Shops Must Confirm](https://ccfrp.com/g80-m3-g82-m4-carbon-fiber-side-skirts-fitment/)
-- [BMW G80/G82/G83 Carbon Fiber Side Skirts — MP-Style](https://ccfrp.com/bmw-g80-g82-g83-carbon-fiber-side-skirts-mp-style/)
-- [BMW G82/G83 M4 Carbon Fiber Side Skirts — Flat-Profile](https://ccfrp.com/bmw-g82-g83-m4-carbon-fiber-side-skirts-flat-profile/)
-
-### Related technical and buying guides
-
-- [BMW M3 and M4 LCI Carbon Fiber Parts: How Shops Should Verify Carryover Fitment](https://ccfrp.com/g80-g82-lci-carbon-fiber-fitment-checks/)
-- [BMW M2, M3 & M4 Carbon Fiber OE Part Number Guide: G87, G80 & G82](https://ccfrp.com/bmw-m2-m3-m4-carbon-fiber-oe-part-numbers/)
-- [BMW G80/G82 Carbon Fiber Grilles: ACC Compatibility Checklist](https://ccfrp.com/bmw-g80-g82-carbon-fiber-grille-acc-compatibility/)
-- [BMW G80/G82 Carbon Fiber Mirror Caps: LHD vs RHD Replacement Checklist](https://ccfrp.com/g80-g82-carbon-mirror-caps-lhd-rhd/)
-- [BMW G87 M2 Carbon Fiber Hoods: What to Check Before Quoting an Installation](https://ccfrp.com/g87-m2-carbon-fiber-hood-fitment-checklist/)
-- [BMW M2, M3 and M4 Carbon Fiber: Build a Better Black Friday Dealer Order](https://ccfrp.com/bmw-m2-m3-m4-black-friday-carbon-fiber/)
-- [BMW M2, M3 and M4 Carbon Fiber Parts: Wholesale Trial Orders](https://ccfrp.com/bmw-m3-m4-m2-carbon-parts-mixed-trial-orders/)
-- [BMW F80 M3 and F82 M4 Carbon Fiber Upgrades: Planning a Customer Build](https://ccfrp.com/bmw-f80-m3-f82-m4-carbon-fiber-build-planning/)
-
-### Continue reading on this blog
-
-- [BMW G80 M3 vs G82 M4 Carbon Fiber Side Skirts: Fitment, Pairs and Wholesale SKUs]({{< relref "posts/carbon-fiber-purchase-order-units.md" >}})
-- [BMW G80 M3 / G82 M4 Carbon Fiber Front Lip: Wholesale Price and Fitment Comparison]({{< relref "posts/carbon-fiber-quote-hardware-scope.md" >}})
-- [BMW G80 M3 Carbon Fiber Parts Guide: Products, Fitment and Wholesale Buying]({{< relref "posts/bmw-g80-m3-carbon-fiber-parts-guide.md" >}})

@@ -1,15 +1,15 @@
 ---
-title: "BMW Carbon Fiber Parts Wholesale: Build a First G80/G82 and G87 Stock Order"
-description: "Choose a first BMW carbon fiber wholesale assortment: G80/G82 front lips, side skirts, diffusers, G87 M2 parts, variant control, carton costs and customer demand."
+title: "BMW Carbon Fiber Wholesale: First G80/G82 and G87 Stock Order"
+description: "Plan a trial BMW stock order by chassis, component, exhaust and carton scope. Set reorder criteria for G80/G82 and G87 parts."
 date: 2026-10-23T00:00:00+08:00
 draft: false
-relatedGuides: ["automotive-carbon-fiber-wholesale-guide", "carbon-fiber-moq-guide", "how-to-start-carbon-fiber-automotive-parts-business"]
-lastmod: 2026-10-23T00:00:00+08:00
+relatedGuides: ["automotive-carbon-fiber-wholesale-guide", "carbon-fiber-quote-hardware-scope", "carbon-fiber-purchase-order-units"]
+lastmod: 2026-12-07
 ---
 
-A new BMW carbon fiber distributor does not need every front lip, diffuser and rear wing in the catalog. It needs a small range that its sales team can identify correctly, its installers can support and its customers have a reason to buy. Buying several styles for the same application can consume cash without expanding the number of customer jobs you can serve.
-
 **Build the first wholesale order around verified chassis-and-part combinations, then choose the styling depth within each combination.** G80 M3, G82 M4 and G87 M2 may be useful catalog starting points, but their presence in a supplier's range is not evidence of demand in your territory. Your own inquiries and workshop activity should determine which ones receive stock.
+
+A new BMW carbon fiber distributor does not need every front lip, diffuser and rear wing in the catalog. It needs a small range that its sales team can identify correctly, its installers can support and its customers have a reason to buy. Buying several styles for the same application can consume cash without expanding the number of customer jobs you can serve.
 
 ## Count demand by chassis and component, not by social-media image
 
@@ -69,6 +69,8 @@ If you allocate freight equally per item, the margin on long parts can look heal
 
 Before adding one more discounted lip, ask whether it changes the carton count or packing arrangement. The marginal shipped cost is the figure you need, not just the supplier's extra-unit price.
 
+Reserve part of the trial-order budget for freight corrections, missing hardware and replacements. Decide whether to expand stock using confirmed sales, recorded installation outcomes and actual replenishment time by chassis and component.
+
 ## What to keep in stock and what to quote to order
 
 | Candidate | Evidence favoring local stock | Reason to keep it as a quotation option |
@@ -83,29 +85,3 @@ There is no fixed number of each product in this table. Those quantities should 
 Keep the first reorder decision tied to what actually happened: sold application, installed version, freight paid, damage or return, and support time. One sale is useful evidence; it is not enough by itself to forecast a whole season.
 
 Prepare a shortlist with chassis, product reference, confirmed supply unit, finish, sample status and requested quantity. Send it to [CCF wholesale](https://ccfrp.com/grow/wholesale/) and ask for product-specific terms plus the proposed packing. That lets you compare a first shipment you can actually receive and sell, rather than a discounted assortment assembled around a headline budget.
-
-## Explore this topic on CCF
-
-### Product references and application guides
-
-- [BMW G80 M3 and G82 M4 Carbon Fiber Spoilers: Matching the Trunk and Mounting Style](https://ccfrp.com/g80-g82-carbon-spoiler-trunk-mounting-fitment/)
-- [BMW G87/G80/G82 Carbon Fiber Fuel Cap Trim Cover](https://ccfrp.com/bmw-g87-g80-g82-carbon-fiber-fuel-cap-trim-cover/)
-- [Installing a BMW G80/G82 Carbon Fiber Front Lip: A Product-Specific Guide](https://ccfrp.com/bmw-g80-g82-carbon-fiber-front-lip-installation/)
-- [BMW G80/G82 Carbon Fiber Front Lips: One-Piece vs Three-Piece Sourcing and Replacement](https://ccfrp.com/g80-g82-one-piece-three-piece-carbon-front-lip/)
-
-### Related technical and buying guides
-
-- [BMW M2, M3 & M4 Carbon Fiber OE Part Number Guide: G87, G80 & G82](https://ccfrp.com/bmw-m2-m3-m4-carbon-fiber-oe-part-numbers/)
-- [BMW M2, M3 and M4 Carbon Fiber: Build a Better Black Friday Dealer Order](https://ccfrp.com/bmw-m2-m3-m4-black-friday-carbon-fiber/)
-- [BMW M3 and M4 LCI Carbon Fiber Parts: How Shops Should Verify Carryover Fitment](https://ccfrp.com/g80-g82-lci-carbon-fiber-fitment-checks/)
-- [BMW F80 M3 and F82 M4 Carbon Fiber Upgrades: Planning a Customer Build](https://ccfrp.com/bmw-f80-m3-f82-m4-carbon-fiber-build-planning/)
-- [Quoting a BMW G87 M2 Carbon Fiber Package: Parts, Hardware and Installation Scope](https://ccfrp.com/g87-m2-carbon-fiber-package-wholesale-quote/)
-- [BMW M2, M3 and M4 Carbon Fiber Parts: Wholesale Trial Orders](https://ccfrp.com/bmw-m3-m4-m2-carbon-parts-mixed-trial-orders/)
-- [BMW G80/G82 Carbon Fiber Exterior Package](https://ccfrp.com/bmw-g80-g82-carbon-fiber-exterior-package/)
-- [BMW G80/G82 Carbon Fiber Front Bumper Canards — AC-Style](https://ccfrp.com/bmw-g80-g82-carbon-fiber-front-bumper-canards-ac-style/)
-
-### Continue reading on this blog
-
-- [BMW G80 M3 vs G82 M4 Carbon Fiber Side Skirts: Fitment, Pairs and Wholesale SKUs]({{< relref "posts/carbon-fiber-purchase-order-units.md" >}})
-- [BMW G82 M4 Carbon Fiber Parts Guide: Choosing Parts for a Coupe Build]({{< relref "posts/bmw-g82-m4-carbon-fiber-parts-guide.md" >}})
-- [BMW G80/G82 Carbon Fiber Rear Diffuser Fitment: Exhaust Openings, Clips and Test Fitting]({{< relref "posts/carbon-fiber-prototype-release-scope.md" >}})

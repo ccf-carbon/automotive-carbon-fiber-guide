@@ -2,7 +2,7 @@
   {
     "id": "materials",
     "title": "Carbon Fiber Materials",
-    "description": "Compare dry carbon, wet layup and prepreg construction.",
+    "description": "Compare prepreg, wet layup and infusion, and verify laminate and backing claims.",
     "guides": [
       "dry-vs-wet-carbon-fiber",
       "prepreg-carbon-fiber-automotive-parts"
@@ -11,7 +11,7 @@
   {
     "id": "manufacturing",
     "title": "Manufacturing & Technology",
-    "description": "Understand layup, curing and surface finishing, and review CCF’s published production processes.",
+    "description": "Follow tooling, layup, cure, finishing and quality checks. Review CCF’s published manufacturing scope.",
     "guides": [
       "how-automotive-carbon-fiber-parts-are-made",
       "automotive-carbon-fiber-surface-finishing-guide",
@@ -36,6 +36,9 @@
       "carbon-fiber-parts-bmw-m3-m4-g80-g82",
       "bmw-g80-m3-carbon-fiber-parts-guide",
       "bmw-g82-m4-carbon-fiber-parts-guide",
+      "carbon-fiber-quote-hardware-scope",
+      "carbon-fiber-purchase-order-units",
+      "carbon-fiber-prototype-release-scope",
       "porsche-992-carbon-fiber-parts-guide",
       "mercedes-w206-carbon-fiber-parts-guide",
       "audi-rs6-carbon-fiber-parts-guide",
@@ -63,8 +66,6 @@
     "guides": [
       "automotive-carbon-fiber-wholesale-guide",
       "carbon-fiber-moq-guide",
-      "carbon-fiber-quote-hardware-scope",
-      "carbon-fiber-purchase-order-units",
       "carbon-fiber-trial-order-cash-budget",
       "how-to-import-carbon-fiber-car-parts-from-china",
       "selling-carbon-fiber-amazon-aces-fitment",
@@ -76,11 +77,10 @@
   {
     "id": "development",
     "title": "OEM/ODM Development",
-    "description": "Prepare a development brief, define tooling scope and agree how to release a prototype.",
+    "description": "Prepare a development brief, agree tooling and prototype approval, and control private-label revisions.",
     "guides": [
       "automotive-carbon-fiber-oem-odm-complete-guide",
       "carbon-fiber-photo-development-brief",
-      "carbon-fiber-prototype-release-scope",
       "private-label-carbon-fiber-parts-explained"
     ]
   }

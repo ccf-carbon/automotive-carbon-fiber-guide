@@ -1,15 +1,15 @@
 ---
-title: "BMW G80 M3 Carbon Fiber Parts Guide: Products, Fitment and Wholesale Buying"
-description: "Choose BMW G80 M3 carbon fiber parts for customer builds or wholesale stock: front lips, side skirts, diffusers, spoilers, hoods, fitment and installation costs."
+title: "BMW G80 M3 Carbon Fiber Parts: Sedan Build Guide"
+description: "Specify G80 M3 lips, skirts, diffusers, wings and panels by bumper and installation scope. Use the sedan’s verified configuration to quote each part."
 keywords: ["BMW G80 M3 carbon fiber parts", "G80 M3 carbon fiber", "G80 M3 carbon fiber front lip", "G80 M3 carbon fiber diffuser", "BMW M3 carbon fiber parts wholesale"]
 date: 2026-10-26T00:00:00+08:00
 draft: false
-relatedGuides: ["carbon-fiber-quote-hardware-scope", "carbon-fiber-prototype-release-scope", "carbon-fiber-trial-order-cash-budget"]
+relatedGuides: ["carbon-fiber-purchase-order-units", "bmw-g82-m4-carbon-fiber-parts-guide", "carbon-fiber-trial-order-cash-budget"]
 ---
 
-A G80 M3 owner asks your shop for a carbon fiber package. The reference photograph shows a front lip, side skirts, a rear diffuser and a high rear wing. It looks like one purchase. In practice, you are pricing several products, several mounting interfaces and possibly an exhaust change.
-
 **Choose BMW G80 M3 carbon fiber parts around the customer's intended build and the car's current configuration.** A front lip, side-skirt pair and trunk spoiler can form a styling proposal without turning the job into a replacement-panel project. A different diffuser, wing or hood brings its own fitment, installation and support work. Agree that scope before offering a package price.
+
+A G80 M3 owner asks your shop for a carbon fiber package. The reference photograph shows a front lip, side skirts, a rear diffuser and a high rear wing. It looks like one purchase. In practice, you are pricing several products, several mounting interfaces and possibly an exhaust change.
 
 This guide is for tuning shops and distributors selecting G80 products. It covers what belongs in the quote, where similar-looking references diverge and what to inspect before committing to wholesale stock.
 
@@ -20,6 +20,8 @@ G80 identifies the M3 sedan. G82 is the M4 coupe, G83 the M4 convertible and G81
 For the initial shortlist, get the production details, current bumper photographs and any relevant modifications. A repaired bumper, an aftermarket exhaust or an existing lip can change the job even when the registration says the expected model year. For LCI applications, ask which production range was checked for the exact part rather than assuming a facelift affects every component in the same way.
 
 Start with [CCF's BMW model catalogs](https://ccfrp.com/vehicles/bmw/) and select the G80/G82 catalog. Keep the individual product reference with your inquiry. Our [M3/M4 fitment checklist]({{< relref "posts/carbon-fiber-parts-bmw-m3-m4-g80-g82.md" >}}) covers the cross-body identification questions in more detail.
+
+Quote a G80 sedan build from one documented configuration. Include photos of the front attachment area, sill ends and rear bumper, then record a separate approval for each interface. Approval of a lip leaves the skirt and diffuser applications open.
 
 ## Which G80 carbon fiber parts belong in the build?
 
@@ -125,29 +127,3 @@ A styling description does not establish original-equipment origin. Identify the
 ### Which parts should a tuning shop order first?
 
 Start with the customer's requested job and the products your installer can evaluate. A lip, skirt pair and spoiler can be assessed as separate selections; a diffuser conversion, wing or replacement panel may need a larger installation scope. There is no universal best-selling G80 package established by this guide.
-
-## Explore this topic on CCF
-
-### Product references and application guides
-
-- [BMW G80 M3 and G82 M4 Carbon Fiber Spoilers: Matching the Trunk and Mounting Style](https://ccfrp.com/g80-g82-carbon-spoiler-trunk-mounting-fitment/)
-- [BMW G80 M3 vs G82 M4 Carbon Fiber Side Skirts: What Shops Must Confirm](https://ccfrp.com/g80-m3-g82-m4-carbon-fiber-side-skirts-fitment/)
-- [BMW G80/G82 Carbon Fiber Rear Diffusers: Standard vs Center-Exit Exhaust Fitment](https://ccfrp.com/g80-g82-carbon-diffuser-exhaust-fitment/)
-- [BMW G80 M3 Carbon Fiber Hood — AC-Style](https://ccfrp.com/bmw-g80-m3-carbon-fiber-hood-ac-style/)
-
-### Related technical and buying guides
-
-- [BMW M3 and M4 LCI Carbon Fiber Parts: How Shops Should Verify Carryover Fitment](https://ccfrp.com/g80-g82-lci-carbon-fiber-fitment-checks/)
-- [BMW M2, M3 & M4 Carbon Fiber OE Part Number Guide: G87, G80 & G82](https://ccfrp.com/bmw-m2-m3-m4-carbon-fiber-oe-part-numbers/)
-- [BMW M2, M3 and M4 Carbon Fiber: Build a Better Black Friday Dealer Order](https://ccfrp.com/bmw-m2-m3-m4-black-friday-carbon-fiber/)
-- [BMW M2, M3 and M4 Carbon Fiber Parts: Wholesale Trial Orders](https://ccfrp.com/bmw-m3-m4-m2-carbon-parts-mixed-trial-orders/)
-- [BMW F80 M3 and F82 M4 Carbon Fiber Upgrades: Planning a Customer Build](https://ccfrp.com/bmw-f80-m3-f82-m4-carbon-fiber-build-planning/)
-- [10 Carbon Fiber Front Lips for BMW M3 and M4](https://ccfrp.com/carbon-fiber-front-lips-bmw-m3-m4-comparison/)
-- [BMW G87 M2 Carbon Fiber Hoods: What to Check Before Quoting an Installation](https://ccfrp.com/g87-m2-carbon-fiber-hood-fitment-checklist/)
-- [BMW G22, G23 and G26 Carbon Fiber Parts: Verify Fitment Before Ordering](https://ccfrp.com/bmw-g22-g23-g26-carbon-fiber-fitment/)
-
-### Continue reading on this blog
-
-- [BMW G80 M3 vs G82 M4 Carbon Fiber Side Skirts: Fitment, Pairs and Wholesale SKUs]({{< relref "posts/carbon-fiber-purchase-order-units.md" >}})
-- [BMW G80 M3 / G82 M4 Carbon Fiber Front Lip: Wholesale Price and Fitment Comparison]({{< relref "posts/carbon-fiber-quote-hardware-scope.md" >}})
-- [BMW M3 G80 & M4 G82/G83 Carbon Fiber Parts: B2B Fitment Checklist]({{< relref "posts/carbon-fiber-parts-bmw-m3-m4-g80-g82.md" >}})

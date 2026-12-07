@@ -30,7 +30,7 @@
     {{- $webPageID := printf "%s#webpage" .Permalink -}}
     {{- $page = merge $page (dict
       "mainEntityOfPage" (dict "@id" $webPageID)
-      "isPartOf" (dict "@id" $webPageID)
+      "author" (dict "@id" $orgID "name" (index $org "name"))
     ) -}}
     {{- with partial "guide-topic.html" . -}}
       {{- $page = merge $page (dict "articleSection" .title) -}}

@@ -1,14 +1,14 @@
 ---
-title: "Automotive Carbon Fiber Surface Finishing Guide: Gloss, Matte and Clear Coat"
-description: "Specify and inspect automotive carbon fiber finishes: gloss and matte clear coat, visible defects, weathering evidence and batch matching."
+title: "Carbon Fiber Finishes: Weave, Clear Coat and Inspection"
+description: "Specify weave direction, gloss or matte clear coat, cosmetic limits and batch matching for visible automotive carbon fiber parts."
 date: 2026-11-04T00:00:00+08:00
 draft: false
-relatedGuides: ["dry-vs-wet-carbon-fiber", "carbon-fiber-sample-evaluation"]
+relatedGuides: ["carbon-fiber-sample-evaluation", "how-automotive-carbon-fiber-parts-are-made", "prepreg-carbon-fiber-automotive-parts"]
 ---
 
-A gloss carbon front lip can look flawless under showroom lights and still look wrong beside the side skirts the customer already owns. The reflections may be sharper, the weave may run in a different direction, or the clear coat may look cloudy at the corners. None of those differences is resolved by ordering another part marked “gloss 2x2.”
-
 **Specify the carbon pattern, coating appearance and acceptance standard separately.** For a wholesale order, approve a physical reference for the visible surfaces, check each part in a matching set, and agree what the factory should do if a later batch differs.
+
+A gloss carbon front lip can look flawless under showroom lights and still look wrong beside the side skirts the customer already owns. The reflections may be sharper, the weave may run in a different direction, or the clear coat may look cloudy at the corners. None of those differences is resolved by ordering another part marked “gloss 2x2.”
 
 ## Gloss or matte: choose for the whole car
 
@@ -18,9 +18,11 @@ A customer adding a rear diffuser to an existing gloss package is making a diffe
 
 Satin needs the same treatment. It is a useful description in a conversation, but not a repeatable acceptance limit by itself. If gloss is measured, agree on the instrument geometry, measurement locations and acceptable variation. Curved components may need a separate representative reference rather than a reading taken wherever the instrument happens to sit flat.
 
+Specify the exposed ply separately from the finish. Plain weave and twill describe how tows interlace. A 3K tow contains nominally 3,000 filaments, as shown for T300 in [Toray’s carbon fiber data sheet](https://www.toraycma.com/wp-content/uploads/T300-Data-Sheet.pdf) (accessed 7 December 2026). On a visible set, mark the weave direction and seam locations on reference photographs and approve the appearance after coating. To verify the full laminate, ask for a construction statement for the selected part.
+
 ## Clear coat and carbon construction answer different questions
 
-A visible woven face tells you little about the backing or cure process. Both prepreg and non-prepreg parts can be sold with gloss or matte finishes. A low-gloss part is not inherently dry carbon, and a deep gloss is not proof of wet layup. See [CCF's dry versus wet carbon comparison](https://ccfrp.com/dry-vs-wet-carbon-fiber-tuning-shops/) for the construction side of the quotation.
+A visible woven face tells you little about the backing or cure process. Both prepreg and non-prepreg parts can be sold with gloss or matte finishes. A low-gloss part is not inherently dry carbon, and a deep gloss is not proof of wet layup. See [CCF's dry versus wet carbon comparison]({{< relref "posts/dry-vs-wet-carbon-fiber.md" >}}) for the construction side of the quotation.
 
 Ask what surface system the finished component has and whether it is supplied ready to install or requires local finishing. Keep that answer separate from the laminate description. If a shop plans to apply film or another coating, review compatibility with the actual surface and the relevant provider's instructions before promising the result.
 
@@ -28,7 +30,7 @@ Ask what surface system the finished component has and whether it is supplied re
 
 For a hood with exposed carbon around a vent, a finish description needs to identify the boundaries. Which face stays exposed? Do the painted areas extend around the edge returns? Is the underside included? Annotate a photo or drawing and keep it with the approved revision.
 
-If paint matching happens locally, identify what arrives from the factory and what the local body shop is expected to do. A lower factory price can simply mean more preparation and finishing after delivery. Use [CCF's materials and finish resources](https://ccfrp.com/category/materials-comparisons/) to distinguish exposed carbon and painted zones before comparing offers.
+If paint matching happens locally, identify what arrives from the factory and what the local body shop is expected to do. A lower factory price can simply mean more preparation and finishing after delivery. Mark which zones arrive painted, which remain visible carbon and which need local preparation.
 
 ## Inspect the surface before fitting or polishing
 
@@ -63,29 +65,3 @@ Keep fitment separate. A flawless finish does not approve the mounting geometry,
 A useful finish line reads: “Exterior visible faces to match approved sample [reference]; [gloss/matte] as shown; [weave appearance]; painted zones and returns per annotated drawing [revision]. Inspect paired pieces together. Obtain approval before any coating or appearance change.”
 
 Send the selected part references, vehicle application and expected quantities through [CCF wholesale](https://ccfrp.com/grow/wholesale/) when requesting a sample. Include photos of the customer's existing carbon if the job involves matching it. The point of the sample is to settle what the buyer will receive and what the shop can confidently promise on the next order.
-
-## Explore this topic on CCF
-
-### Product references and application guides
-
-- [BMW Carbon Fiber Trim: Customer Feedback on Finish and Packaging](https://ccfrp.com/bmw-carbon-fiber-trim-customer-quality-packaging/)
-- [BMW G80/G82 Gloss Black Front Grille — E-CSL-Style](https://ccfrp.com/bmw-g80-g82-gloss-black-front-grille-e-csl-style/)
-- [BMW G8x Gloss Black Grille Inserts](https://ccfrp.com/bmw-g8x-gloss-black-grille-inserts/)
-- [Aston Martin DB11 Carbon Fiber Body Kits: Comparing Lips, Skirts and Rear Pieces](https://ccfrp.com/aston-martin-db11-carbon-fiber-body-kits-comparing-lips-skirts-and-rear-pieces/)
-
-### Related technical and buying guides
-
-- [How to Read UV and Clear-Coat Test Reports for Carbon Fiber Parts](https://ccfrp.com/carbon-fiber-uv-resistance-test-report/)
-- [Gloss or Matte Carbon Fiber: How to Choose for Customer Builds](https://ccfrp.com/gloss-vs-matte-carbon-fiber-car-parts/)
-- [How to Assess Yellowing or Cloudiness on Carbon Fiber Parts](https://ccfrp.com/carbon-fiber-yellowing-cloudy-clear-coat/)
-- [Matching Carbon Fiber Weave and Finish Across a BMW Exterior Package](https://ccfrp.com/matching-carbon-fiber-weave-finish-bmw/)
-- [Reordering Carbon Fiber Parts: Keeping Finish, Fitment and Hardware Consistent](https://ccfrp.com/carbon-fiber-parts-wholesale-reorders/)
-- [Carbon Fiber Weave Patterns: Plain, Twill and 3K Explained](https://ccfrp.com/carbon-fiber-weave-patterns-automotive-parts/)
-- [How to Choose a 3PL for Carbon Fiber Hoods and Body Kits](https://ccfrp.com/3pl-for-automotive-body-kits/)
-- [Audi A4/S4 B9 Carbon Front Lips: B9 and PA Catalog Comparison](https://ccfrp.com/audi-a4-s4-b9-carbon-fiber-front-lips-what-to-check-on-facelift-cars/)
-
-### Continue reading on this blog
-
-- [Carbon Fiber OEM & ODM: RFQ, Tooling and Approval Guide]({{< relref "posts/automotive-carbon-fiber-oem-odm-complete-guide.md" >}})
-- [BMW G80 M3 Carbon Fiber Parts Guide: Products, Fitment and Wholesale Buying]({{< relref "posts/bmw-g80-m3-carbon-fiber-parts-guide.md" >}})
-- [BMW G80/G82 Carbon Fiber Rear Diffuser Fitment: Exhaust Openings, Clips and Test Fitting]({{< relref "posts/carbon-fiber-prototype-release-scope.md" >}})

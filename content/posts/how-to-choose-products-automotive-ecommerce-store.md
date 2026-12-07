@@ -1,15 +1,15 @@
 ---
 title: "How to Choose Products for an Automotive E-commerce Store"
-description: "Select automotive e-commerce products by demand, fitment evidence, shipped margin and support workload. Carbon fiber examples and a practical shortlist worksheet."
+description: "Shortlist automotive products by customer demand, evidence-backed fitment, shipped margin and fulfillment workload using carbon fiber examples."
 keywords: ["automotive ecommerce products", "car parts product selection", "automotive e-commerce product selection"]
 date: 2026-11-13T00:00:00+08:00
 draft: false
-relatedGuides: ["how-to-start-automotive-aftermarket-brand", "carbon-fiber-trial-order-cash-budget", "selling-carbon-fiber-amazon-aces-fitment"]
+relatedGuides: ["selling-carbon-fiber-amazon-aces-fitment", "how-to-start-carbon-fiber-automotive-parts-business", "automotive-carbon-fiber-wholesale-guide"]
 ---
 
-A carbon fiber hood may have a higher selling price than a mirror-cap pair, yet be the weaker first product for your store. Its carton takes more space, the installation needs more information, and one damaged delivery can consume a substantial amount of time. The smaller product is not automatically better either: an unclear housing variant can generate repeated wrong orders.
-
 **Choose products by the demand you can reach, the application you can describe and the margin left after delivery and support.** Supplier catalog size is not a product-selection strategy.
+
+A carbon fiber hood may have a higher selling price than a mirror-cap pair, yet be the weaker first product for your store. Its carton takes more space, the installation needs more information, and one damaged delivery can consume a substantial amount of time. The smaller product is not automatically better either: an unclear housing variant can generate repeated wrong orders.
 
 This guide uses vehicle-specific carbon fiber accessories as examples. It focuses on choosing a sellable range, rather than the wider brand-launch work covered in our [aftermarket brand guide]({{< relref "posts/how-to-start-automotive-aftermarket-brand.md" >}}).
 
@@ -54,6 +54,8 @@ Keep confirmed information separate from unknown fields. If the product's applic
 For mirror caps, identify overlay versus replacement. For skirts, state whether the price buys a pair. For kits, show the actual components. A customer should not have to infer the sales unit from the number of pieces in a photograph.
 
 [CCF's dealer-data guide](https://ccfrp.com/carbon-fiber-dealer-product-data/) provides a structure for these fields. The resulting listing should describe the quoted item, not a broader vehicle generation.
+
+Before approving a SKU, draft the listing and the return intake fields from the same evidence. If your team cannot explain fitment exclusions or identify the shipped revision when a buyer reports a problem, keep that SKU out of the initial range.
 
 ## Calculate the shipped margin for each candidate
 
@@ -112,29 +114,3 @@ For a proven item, verify the reference and any production changes before reorde
 Contact [CCF wholesale](https://ccfrp.com/grow/wholesale/) with the vehicle focus, selected references, quantities, destination and missing information. Ask for sample terms and packing before committing to stock.
 
 Where a product requires new geometry or a distinct branded development, use [CCF OEM/ODM review](https://ccfrp.com/grow/oem-odm/) and separate development costs from catalog supply. A new store does not need exclusive tooling to begin learning which products its market will buy.
-
-## Explore this topic on CCF
-
-### Product and fulfillment routes
-
-- [Vehicle applications](https://ccfrp.com/vehicles/)
-- [Carbon fiber product categories](https://ccfrp.com/products/)
-- [Wholesale supply](https://ccfrp.com/grow/wholesale/)
-- [Individual fulfillment options](https://ccfrp.com/grow/dropshipping/)
-
-### Selection and purchasing research
-
-- [Dealer product-data requirements](https://ccfrp.com/carbon-fiber-dealer-product-data/)
-- [Compare complete quotations](https://ccfrp.com/compare-carbon-fiber-wholesale-quotes/)
-- [Sample inspection](https://ccfrp.com/carbon-fiber-sample-inspection-wholesale-order/)
-- [Packing-list identification](https://ccfrp.com/carbon-fiber-packing-list-dealer-checklist/)
-- [Choose a supplier](https://ccfrp.com/how-to-choose-a-carbon-fiber-parts-supplier/)
-- [Start a carbon fiber business](https://ccfrp.com/how-to-start-carbon-fiber-automotive-parts-business/)
-- [OEM/ODM development](https://ccfrp.com/grow/oem-odm/)
-- [Request product information](https://ccfrp.com/contact/)
-
-### Continue reading on this blog
-
-- [Launch an aftermarket brand]({{< relref "posts/how-to-start-automotive-aftermarket-brand.md" >}})
-- [Plan a trial stock order]({{< relref "posts/carbon-fiber-trial-order-cash-budget.md" >}})
-- [Prepare fitment data for online sales]({{< relref "posts/selling-carbon-fiber-amazon-aces-fitment.md" >}})

@@ -18,7 +18,7 @@
       <p class="back-to-guides"><a href="{{ "posts/" | relURL }}">← All buying guides</a>{{ if not (partial "is-strategic-reprint.html" .) }}{{ with partial "guide-topic.html" . }} · <a href="{{ "posts/" | relURL }}#{{ .id }}">{{ .title }}</a>{{ end }}{{ end }}</p>
     </div>
     <aside class="article-sidebar" aria-label="Article navigation">
-      <div class="sidebar-inner"><p class="eyebrow">On this page</p>{{ .TableOfContents }}<div class="sidebar-official"><strong>Looking for products?</strong><p>Find current applications on our official website.</p><a href="https://ccfrp.com/vehicles/">Explore ccfrp.com →</a></div></div>
+      <div class="sidebar-inner"><p class="eyebrow">On this page</p>{{ .TableOfContents }}{{ if partial "is-strategic-reprint.html" . }}<div class="sidebar-official"><strong>Looking for products?</strong><p>Find current applications on our official website.</p><a href="https://ccfrp.com/vehicles/">Explore ccfrp.com →</a></div>{{ end }}</div>
     </aside>
   </div>
   {{ else }}

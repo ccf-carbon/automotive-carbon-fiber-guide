@@ -1,15 +1,15 @@
 ---
-title: "How Automotive Carbon Fiber Fitment Is Tested: Evidence Buyers Should Request"
-description: "Evaluate carbon fiber fitment evidence before bulk buying: vehicle identity, mounting holes, panel gaps, installation work and repeat-order controls."
+title: "How to Test Automotive Carbon Fiber Fitment"
+description: "Build a fitment record for a specific vehicle and part revision. Check mounting, gaps and clearance before permanently modifying the part."
 keywords: ["carbon fiber fitment testing", "automotive aftermarket fitment", "carbon fiber parts fitment"]
 date: 2026-11-05T00:00:00+08:00
 draft: false
-relatedGuides: ["carbon-fiber-sample-evaluation", "carbon-fiber-fitment-hidden-cost"]
+relatedGuides: ["carbon-fiber-parts-bmw-m3-m4-g80-g82", "carbon-fiber-fitment-hidden-cost", "mercedes-w206-carbon-fiber-parts-guide"]
 ---
 
-A supplier sends a photograph of a BMW with a carbon front lip installed. The outline looks right and the caption says “perfect fitment.” Before placing a wholesale order, you still need to know which lip was fitted, which bumper was used, what hardware was needed and whether the installer modified anything.
-
 **A useful fitment test identifies the product and vehicle, checks the relevant interfaces and records the work required to achieve the result.** A finished-car photograph is supporting evidence. It is not the whole test.
+
+A supplier sends a photograph of a BMW with a carbon front lip installed. The outline looks right and the caption says “perfect fitment.” Before placing a wholesale order, you still need to know which lip was fitted, which bumper was used, what hardware was needed and whether the installer modified anything.
 
 For an overseas distributor, this distinction affects the retail listing, installation estimate and return risk. The question is whether the evidence supports the application you intend to sell.
 
@@ -54,7 +54,7 @@ Use consistent reference points. A dimension measured from a flexible edge or a 
 
 There is no universal millimeter limit suitable for every carbon lip, diffuser, mirror cap and replacement panel. The design and agreed application determine what needs to be controlled. Where the parties use an original component as a comparison, identify that reference and its condition.
 
-For a remote review, distinguish what the images establish from what remains unmeasured. CCF's [remote sample-review guide](https://ccfrp.com/remote-carbon-fiber-sample-review/) helps keep a photographic appearance review from turning into an unsupported fitment approval.
+For a remote review, record which measurements the images show, then list the interfaces still awaiting inspection. Reserve fitment approval until the agreed checks are complete.
 
 ## Diffusers need the exhaust relationship checked
 
@@ -66,19 +66,21 @@ Clearance and heat requirements need the relevant product and vehicle informatio
 
 Likewise, a wing or spoiler conversion needs its supports, receiving panel and any relevant movement reviewed. Physical seating does not establish an aerodynamic load rating or approval of a changed vehicle function.
 
+Photograph each defined measurement location and state which body reference you used. Repeat the check after the part is seated according to the instructions. When the final gap differs from the dry fit, record the fastener sequence and any change to the vehicle or part setup.
+
 ## Record every adjustment needed
 
 If installation requires trimming, drilling, additional hardware or removal of existing trim, record it against the proposed instructions. Some modifications may be part of the documented method. Others may indicate a wrong application or a problem requiring correction.
 
 Do not describe both situations simply as “installed successfully.” A shop deciding whether to sell the part needs to know the actual labor and changes involved.
 
-When the cause is unclear, preserve the received condition and report it before irreversible work. CCF's [checks before trimming or drilling](https://ccfrp.com/carbon-fiber-parts-not-fitting/) provides a useful escalation route. Wide views, labels and marked contact areas are easier to assess than an isolated close-up labeled “bad fit.”
+When the cause is unclear, preserve the received condition and report it before irreversible work. Send the supplier wide views, the part label and marked contact areas so the part and installation can be reviewed together.
 
 ## Approve the tested revision, not the entire catalog
 
 A sample decision should identify the product, vehicle, findings and remaining issues. If the visible finish is accepted while an exhaust interface is pending, keep those outcomes separate.
 
-CCF's [sample inspection guide](https://ccfrp.com/carbon-fiber-sample-inspection-wholesale-order/) explains how to distinguish observations from acceptance. For fitment, attach the vehicle record and installation findings rather than relying on a general “sample approved” message.
+CCF's [sample inspection guide]({{< relref "posts/carbon-fiber-sample-evaluation.md" >}}) explains how to distinguish observations from acceptance. For fitment, attach the vehicle record and installation findings rather than relying on a general “sample approved” message.
 
 A correction also needs review. If a revised lip has a changed mounting flange, keep the old and new samples identifiable. Approval of the previous visible face does not establish the new interface.
 
@@ -115,29 +117,3 @@ Agree a proportionate inspection plan for the product. Vehicle trials and produc
 ### Can fitment photos support a wholesale order?
 
 Yes, when they identify the relevant product and vehicle and are accompanied by clear installation findings. Ask what remains unverified before relying on them in your customer promise.
-
-## Explore this topic on CCF
-
-### Product references and application guides
-
-- [BMW G80 M3 and G82 M4 Carbon Fiber Spoilers: Matching the Trunk and Mounting Style](https://ccfrp.com/g80-g82-carbon-spoiler-trunk-mounting-fitment/)
-- [Audi RS7 Carbon Fiber Rear Diffusers: Bumper and Exhaust Fitment](https://ccfrp.com/audi-rs7-carbon-fiber-diffuser-fitment/)
-- [BMW G87 Carbon Fiber Front Lips: Choosing the Right Version](https://ccfrp.com/bmw-g87-carbon-fiber-front-lip-fitment/)
-- [Front Lip vs Splitter: Differences, Fitment and Daily Use](https://ccfrp.com/front-lip-vs-splitter-buying-guide/)
-
-### Related technical and buying guides
-
-- [Porsche 992 and 992 Turbo S Carbon Fiber Parts: Fitment Is Part-Specific](https://ccfrp.com/porsche-992-turbo-s-carbon-fiber-fitment/)
-- [Installation Evidence Packs: What Private-Label Carbon Parts Buyers Should Request](https://ccfrp.com/private-label-carbon-parts-installation-evidence-pack/)
-- [BMW G87 M2 Carbon Fiber Hoods: What to Check Before Quoting an Installation](https://ccfrp.com/g87-m2-carbon-fiber-hood-fitment-checklist/)
-- [Audi R8 Carbon Fiber Exterior Parts: What to Confirm Before Ordering](https://ccfrp.com/audi-r8-carbon-fiber-parts-fitment/)
-- [Audi RS3 Carbon Diffusers: 8V/8Y Fitment and LED Options](https://ccfrp.com/audi-rs3-carbon-fiber-diffusers-led-and-non-led-options-explained/)
-- [Audi RS6 Carbon Fiber Parts: A Workshop Fitment and Selection Guide](https://ccfrp.com/audi-rs6-carbon-fiber-parts-fitment/)
-- [BMW Carbon Fiber Parts Fitment Data: Building a Dealer Catalog That Reduces Wrong Orders](https://ccfrp.com/bmw-carbon-fiber-parts-fitment-data-dealers/)
-- [BMW F80/F82/F83 Carbon Fiber Spoilers: A Fitment Checklist](https://ccfrp.com/bmw-f80-f82-f83-carbon-fiber-spoiler-fitment/)
-
-### Continue reading on this blog
-
-- [BMW G80 M3 Carbon Fiber Parts Guide: Products, Fitment and Wholesale Buying]({{< relref "posts/bmw-g80-m3-carbon-fiber-parts-guide.md" >}})
-- [Carbon Fiber Fitment Problems: Calculate Rework & Return Costs]({{< relref "posts/carbon-fiber-fitment-hidden-cost.md" >}})
-- [BMW M3 G80 & M4 G82/G83 Carbon Fiber Parts: B2B Fitment Checklist]({{< relref "posts/carbon-fiber-parts-bmw-m3-m4-g80-g82.md" >}})

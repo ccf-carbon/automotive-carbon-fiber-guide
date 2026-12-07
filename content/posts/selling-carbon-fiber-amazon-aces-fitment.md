@@ -1,14 +1,14 @@
 ---
-title: "Carbon Fiber Fitment Data for Amazon Sellers: ACES & SKU Checklist"
-description: "Build evidence-based vehicle fitment records for carbon fiber listings; understand ACES and PIES and verify current Amazon submission requirements."
+title: "Amazon Carbon Fiber Fitment Data: ACES, PIES and SKU Records"
+description: "Prepare fitment evidence for carbon fiber listings. Separate ACES application data from PIES product information and verify the marketplace submission route."
 keywords: ["Amazon ACES fitment", "Amazon automotive fitment data", "Amazon auto parts listing carbon fiber", "ACES XML carbon fiber parts", "Amazon Part Finder", "Amazon vehicle fitment seller", "Auto Care Association ACES"]
 date: 2026-10-15
 draft: false
 cover:
   image: "/automotive-carbon-fiber-guide/images/posts/amazon-aces-fitment-cover.jpg"
-  alt: "Amazon automotive Part Finder showing year make model fitment results for carbon fiber car parts"
-lastmod: 2026-10-16
-relatedGuides: ["carbon-fiber-parts-bmw-m3-m4-g80-g82", "carbon-fiber-sample-evaluation", "how-to-start-carbon-fiber-automotive-parts-business"]
+  alt: "White BMW sedan driving on a road"
+lastmod: 2026-12-07
+relatedGuides: ["how-automotive-carbon-fiber-fitment-is-tested", "how-to-choose-products-automotive-ecommerce-store", "how-to-start-carbon-fiber-automotive-parts-business"]
 ---
 
 **Treat fitment as a maintained SKU record, not a phrase such as “fits BMW 2021+.”** Identify the exact vehicle configuration, component revision, installation method and supporting evidence before publishing compatibility. Marketplace acceptance of data does not prove physical fitment.
@@ -52,6 +52,10 @@ Suppose a supplier has verified a front lip on one particular bumper configurati
 
 Keep proposed applications separate from verified ones. If a qualifier cannot be represented clearly in the channel's accepted fields, resolve the limitation before publishing a broader fitment claim. Do not rely on a small note to contradict an expansive compatibility table.
 
+Store source evidence and marketplace submissions separately. If a revision changes a bumper or equipment limitation, identify each affected listing and withdraw unsupported rows while the new application is verified. The [Auto Care Association’s 2026 ACES and PIES release](https://www.autocare.org/news/latest-news/details/2026/04/02/auto-care-association-releases-aces--5.0-and-pies--8.0) documents the standards’ roles. Check your marketplace separately for its current route and requirements.
+
+For a wholesale catalog handover, ask for the fitment record, exclusions and who owns future updates. [CCF’s dealer product-data checklist](https://ccfrp.com/carbon-fiber-dealer-product-data/) lists additional product fields used in a dealer handover.
+
 ## Before publishing or updating a listing
 
 - [ ] Product photos correspond to the actual SKU and revision.
@@ -77,29 +81,3 @@ Ask what is available: raw fitment records, a spreadsheet or a validated feed. C
 ### What should happen after a fitment complaint?
 
 Record the customer's configuration and the supplied revision, review the evidence and suspend questionable applications while investigating. Update both the source record and each affected sales channel.
-
-## Explore this topic on CCF
-
-### Product references and application guides
-
-- [BMW G80 M3 and G82 M4 Carbon Fiber Spoilers: Matching the Trunk and Mounting Style](https://ccfrp.com/g80-g82-carbon-spoiler-trunk-mounting-fitment/)
-- [Audi RS7 Carbon Fiber Rear Diffusers: Bumper and Exhaust Fitment](https://ccfrp.com/audi-rs7-carbon-fiber-diffuser-fitment/)
-- [BMW G87 Carbon Fiber Front Lips: Choosing the Right Version](https://ccfrp.com/bmw-g87-carbon-fiber-front-lip-fitment/)
-- [Front Lip vs Splitter: Differences, Fitment and Daily Use](https://ccfrp.com/front-lip-vs-splitter-buying-guide/)
-
-### Related technical and buying guides
-
-- [BMW G87 M2 Carbon Fiber Hoods: What to Check Before Quoting an Installation](https://ccfrp.com/g87-m2-carbon-fiber-hood-fitment-checklist/)
-- [BMW Carbon Fiber Parts Fitment Data: Building a Dealer Catalog That Reduces Wrong Orders](https://ccfrp.com/bmw-carbon-fiber-parts-fitment-data-dealers/)
-- [BMW F80/F82/F83 Carbon Fiber Spoilers: A Fitment Checklist](https://ccfrp.com/bmw-f80-f82-f83-carbon-fiber-spoiler-fitment/)
-- [Mercedes W463 Carbon Fiber Parts: Model-Year and Body-Version Checklist](https://ccfrp.com/mercedes-w463-carbon-fiber-parts-fitment/)
-- [Toyota Supra MK5 A90 Carbon Fiber Hoods: Fitment and Buying Checklist](https://ccfrp.com/supra-a90-carbon-fiber-hood-fitment/)
-- [How to Structure a Vehicle Fitment Selector for an Automotive Parts Store](https://ccfrp.com/vehicle-fitment-selector-automotive-parts-store/)
-- [How to Prepare 3D Scan Data for a Carbon Fiber Parts RFQ](https://ccfrp.com/3d-scan-data-carbon-fiber-parts-manufacturing/)
-- [What a Carbon Fiber Product Data Sheet Should Include for Dealers](https://ccfrp.com/carbon-fiber-dealer-product-data/)
-
-### Continue reading on this blog
-
-- [BMW M3 G80 & M4 G82/G83 Carbon Fiber Parts: B2B Fitment Checklist]({{< relref "posts/carbon-fiber-parts-bmw-m3-m4-g80-g82.md" >}})
-- [BMW G80 M3 Carbon Fiber Parts Guide: Products, Fitment and Wholesale Buying]({{< relref "posts/bmw-g80-m3-carbon-fiber-parts-guide.md" >}})
-- [BMW G82 M4 Carbon Fiber Parts Guide: Choosing Parts for a Coupe Build]({{< relref "posts/bmw-g82-m4-carbon-fiber-parts-guide.md" >}})
