@@ -20,20 +20,53 @@
 # ============================================================
 /docs/
 /reports/
+site-analysis/
+reports/
+internal/
+private/
+private-drafts/
+screenshots/
 /.screenshots/
+.screenshots/
+.tmp/
+tmp/
+release-checks/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.docx
+*.zip
+*.7z
+*.tar
+*.gz
+*audit*.json
+*audit*.md
 
 # ============================================================
 # Environment variables and credentials
 # ============================================================
 .env
 .env.*
-!.env.example
-!.env.sample
 .dev.vars
 .dev.vars.*
-!.dev.vars.example
 *.pem
 *.key
+*.p12
+*.pfx
+*.jks
+*.kdbx
+.aws/
+.ssh/
+.gnupg/
+.npmrc
+.netrc
+.git-credentials
+.gitconfig
+credentials.json
+secrets.json
+release-plan.json
+service-account*.json
 
 # ============================================================
 # Dependencies and cache
@@ -50,6 +83,12 @@ __pycache__/
 *.log
 *.tmp
 *.bak
+*.swp
+*.orig
+*.rej
+*.sqlite
+*.sqlite3
+*.sql
 
 # ============================================================
 # Operating system files

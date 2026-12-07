@@ -89,12 +89,12 @@ def find_hugo(explicit):
 
 
 def build_preview(entries, hugo):
-    preview_root = (PROJECT / 'public/release-checks').resolve()
+    preview_root = PROJECT / 'site-analysis/release-checks'
+    if preview_root.resolve() != preview_root:
+        raise RuntimeError('Preview directory must stay in the ignored audit directory')
     preview_root.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='ccf-blog-preview-', dir=preview_root) as tmp:
         workspace = Path(tmp)
-        if not workspace.resolve().is_relative_to((PROJECT / 'public').resolve()):
-            raise RuntimeError('Preview directory must stay inside the ignored workspace output')
         shutil.copytree(PROJECT / 'content', workspace / 'content')
         shutil.copytree(PROJECT / 'data', workspace / 'data')
         topics = json.loads((workspace / 'data/buyer_topics.json').read_text(encoding='utf-8'))
@@ -112,6 +112,8 @@ def build_preview(entries, hugo):
         output = run(hugo, '--gc', '--minify', '--clock', clock,
                      '--destination', workspace / 'public', '--printPathWarnings', env=env)
         print(output)
+        print(run(sys.executable, PROJECT / 'scripts/check_public_safety.py',
+                  '--artifact', workspace / 'public'))
         print(run(sys.executable, PROJECT / 'scripts/check_site.py', workspace / 'public',
                   '--topics', topics_file, '--content-dir', workspace / 'content'))
         for entry in entries:
@@ -199,6 +201,7 @@ def main():
     staged = set(run('git', 'diff', '--cached', '--name-only').splitlines())
     if staged != {relative, 'data/buyer_topics.json'}:
         raise RuntimeError('Unexpected staged files; nothing committed')
+    print(run(sys.executable, PROJECT / 'scripts/check_public_safety.py'))
     run('git', 'commit', '-m', f"Publish blog: {today} {entry['slug']}", '--', relative, 'data/buyer_topics.json')
     print('Committed one article and its directory entry: ' + run('git', 'rev-parse', '--short', 'HEAD'))
     if args.push:
