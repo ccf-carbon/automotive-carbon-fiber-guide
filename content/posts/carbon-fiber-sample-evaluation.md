@@ -19,6 +19,8 @@ Ask for the component's construction, replacement-versus-overlay design, mountin
 
 Agree who pays for samples, freight, test fitting and revisions. Do not assume sample approval includes tooling ownership, product certification or authorization to manufacture the full order.
 
+[Ask CCF about a sample for your application](https://ccfrp.com/contact/?utm_campaign=buyer_guides&utm_content=carbon-fiber-sample-evaluation&utm_medium=referral&utm_source=github_pages). Send the vehicle configuration, SKU or product reference, sample quantity and destination. Include any fitment or finish checks you plan to run so CCF can confirm sample availability and clarify how the proposed sample relates to the bulk-order specification.
+
 ## Six checks to document
 
 | Check | Method and evidence | Approval basis |

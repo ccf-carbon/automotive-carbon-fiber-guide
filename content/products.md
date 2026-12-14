@@ -6,7 +6,7 @@ lastmod: 2026-12-07
 draft: false
 ---
 
-**Start with the vehicle and component, then confirm the exact SKU.** Use [CCF’s current product catalog](https://ccfrp.com/catalogs/) to prepare a shortlist by vehicle.
+**Start with the vehicle and component, then confirm the exact SKU.** [Browse CCF parts by vehicle](https://ccfrp.com/vehicles/) to find model-specific product references for your shortlist.
 
 ## What are you sourcing?
 
@@ -19,7 +19,7 @@ draft: false
 | Hoods and trunks | Replacement scope, latch/hinge interfaces and installation requirements |
 | Mirror covers and trim | Housing or trim version, replacement versus overlay, clips or adhesive |
 
-Use the [official vehicle directory](https://ccfrp.com/vehicles/) to identify candidate applications. A vehicle appearing in a directory does not mean every component is available for it. Confirm the SKU and fitment scope before ordering.
+For additional makes and models, use the [supplementary PDF catalogs](https://ccfrp.com/catalogs/) to find product references. Confirm current availability and fitment for each shortlisted SKU before ordering.
 
 ## Compare the same specification
 

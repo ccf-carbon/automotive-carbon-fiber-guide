@@ -33,6 +33,10 @@ For a first order, request a [sample evaluation]({{< relref "posts/carbon-fiber-
 
 Ask for minimums by base part, finish and packaging line. When a supplier gives a combined order minimum, record which variants can be pooled and which must meet their own minimum. Convert all prices to the same saleable unit before comparing quotes.
 
+CCF's existing catalog products can be ordered from **one sales unit**, subject to SKU availability. A sales unit may be a piece, pair or set, depending on the product. This lets you evaluate a sample or start with a small trial order before committing to more stock. OEM/ODM development has project-specific prototype quantities, tooling costs and production minimums.
+
+[Explore CCF wholesale supply for samples and small trial orders](https://ccfrp.com/grow/wholesale/?utm_campaign=buyer_guides&utm_content=carbon-fiber-moq-guide&utm_medium=referral&utm_source=github_pages). Share your SKU shortlist, trial quantities and destination to confirm availability, sales units and mixed-SKU options.
+
 ## Compare tooling and production separately
 
 An existing mold does not automatically mean stock is available. New tooling does not automatically belong to the buyer who pays for it. Specify ownership, permitted use, maintenance, storage, modification and release terms in writing.
