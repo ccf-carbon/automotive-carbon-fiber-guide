@@ -1,8 +1,37 @@
 <footer class="footer resource-footer">
   <div class="footer-grid">
-    <div><a class="footer-brand" href="{{ "" | absLangURL }}">CCF Knowledge Hub</a><p>Automotive carbon fiber guides published by CCF.</p><p>Official B2B website: <a href="https://ccfrp.com/">ccfrp.com</a></p></div>
-    <nav aria-label="Buyer resources"><h2>Plan your purchase</h2><a href="{{ "posts/" | relURL }}">All buying guides</a><a href="{{ "products/" | relURL }}">Build a product shortlist</a><a href="{{ "sourcing/" | relURL }}">Sourcing workflow</a><a href="{{ "oem/" | relURL }}">Prepare an OEM/ODM brief</a></nav>
-    <nav aria-label="Official CCF website"><h2>Work with CCF</h2><a href="https://ccfrp.com/vehicles/">Vehicle applications</a><a href="https://ccfrp.com/about/">Company & factory information</a><a href="https://ccfrp.com/contact/">Business inquiries</a><a href="mailto:info@ccfrp.com">info@ccfrp.com</a><a href="https://wa.me/8613427690360">WhatsApp: +86 134 2769 0360</a></nav>
+    <div>
+      <a class="footer-brand" href="{{ "" | relURL }}"><strong class="ccf-wordmark">CCF</strong> Knowledge Hub</a>
+      <p>Automotive carbon fiber manufacturer and publisher of technical guides for aftermarket buyers.</p>
+      <p>Guangzhou headquarters · Qingyuan production base</p>
+      {{ partial "ccf-link.html" (dict "key" "official" "placement" "footer" "label" "Official Website") }}
+    </div>
+    <nav aria-label="Technical resources">
+      <h2>Technical Resources</h2>
+      <a href="{{ "posts/" | relURL }}">All technical guides</a>
+      <a href="{{ "posts/" | relURL }}#materials">Carbon fiber materials</a>
+      <a href="{{ "posts/" | relURL }}#quality">Quality control &amp; fitment</a>
+      <a href="{{ "sourcing/" | relURL }}">Sourcing workflow</a>
+      <a href="{{ "products/" | relURL }}">Product selection guide</a>
+      <a href="{{ "oem/" | relURL }}">OEM/ODM brief</a>
+    </nav>
+    <nav aria-label="Business solutions">
+      <h2>Business Solutions</h2>
+      {{ partial "ccf-link.html" (dict "key" "products" "placement" "footer" "label" "Products") }}
+      {{ partial "ccf-link.html" (dict "key" "wholesale" "placement" "footer" "label" "Wholesale") }}
+      {{ partial "ccf-link.html" (dict "key" "oem" "placement" "footer" "label" "OEM/ODM") }}
+      {{ partial "ccf-link.html" (dict "key" "contact" "fragment" "inquiry-form" "placement" "footer" "tracking" "private_label" "label" "Private Label") }}
+      {{ partial "ccf-link.html" (dict "key" "contact" "placement" "footer" "label" "Contact CCF") }}
+    </nav>
+    <nav aria-label="Company">
+      <h2>Company</h2>
+      <a href="{{ "about/" | relURL }}">About CCF</a>
+      {{ partial "ccf-link.html" (dict "key" "about" "placement" "footer" "label" "Company & Factory") }}
+      <a href="{{ "contact/" | relURL }}">Prepare an inquiry</a>
+      <a href="mailto:info@ccfrp.com">info@ccfrp.com</a>
+      <a href="https://wa.me/8613427690360">WhatsApp <span class="external-arrow" aria-hidden="true">↗</span></a>
+      {{ partial "ccf-link.html" (dict "key" "about" "fragment" "ccf-company-video" "tracking" "factory_video" "placement" "footer" "label" "Factory Video (YouTube)") }}
+    </nav>
   </div>
   <div class="footer-bottom"><span>© {{ now.Year }} CCF · <a href="{{ "about/" | relURL }}">About this guide</a></span><span>Built with <a href="https://gohugo.io/">Hugo</a> & <a href="https://github.com/adityatelange/hugo-PaperMod/">PaperMod</a></span></div>
 </footer>
@@ -17,41 +46,6 @@
 {{- end }}
 
 {{- partial "extend_footer.html" . }}
-
-<script>
-    let menu = document.getElementById('menu');
-    if (menu) {
-        // Set the scroll position
-        const scrollPosition = localStorage.getItem("menu-scroll-position");
-        if (scrollPosition) {
-            menu.scrollLeft = parseInt(scrollPosition, 10);
-        }
-        
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
-    }
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            e.preventDefault();
-            var id = this.getAttribute("href").substr(1);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
-            }
-            if (id === "top") {
-                history.replaceState(null, null, " ");
-            } else {
-                history.pushState(null, null, `#${id}`);
-            }
-        });
-    });
-
-</script>
 
 {{- if (not site.Params.disableScrollToTop) }}
 <script>

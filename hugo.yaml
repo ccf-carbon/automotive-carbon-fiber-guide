@@ -32,7 +32,7 @@ params:
     favicon: "favicon.svg"
 
   defaultTheme: light
-  disableThemeToggle: true
+  disableThemeToggle: false
 
   ShowReadingTime: true
   ShowShareButtons: false
@@ -49,36 +49,19 @@ params:
 
 menu:
   main:
-
+    - identifier: home
+      name: "Home"
+      pageRef: "/"
+      weight: 5
     - identifier: guides
-      name: "Guides"
-      url: "/posts/"
+      name: "Technical Guides"
+      pageRef: "/posts"
       weight: 10
-
-    - identifier: products
-      name: "Products"
-      url: "/products/"
-      weight: 20
 
     - identifier: sourcing
       name: "Sourcing"
-      url: "/sourcing/"
+      pageRef: "/sourcing"
       weight: 30
-
-    - identifier: oem
-      name: "OEM / ODM"
-      url: "/oem/"
-      weight: 40
-
-    - identifier: about
-      name: "About"
-      url: "/about/"
-      weight: 50
-
-    - identifier: contact
-      name: "Contact"
-      url: "/contact/"
-      weight: 60
 
 markup:
   goldmark:

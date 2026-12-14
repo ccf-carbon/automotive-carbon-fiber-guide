@@ -1,20 +1,68 @@
-<section class="profile" aria-labelledby="buyer-guide-title">
-  <div class="profile_inner">
+<section class="hub-hero" aria-labelledby="buyer-guide-title">
+  <div class="hub-hero-copy">
+    <p class="eyebrow">CCF Technical Library</p>
     <h1 id="buyer-guide-title">{{ site.Params.profileMode.title }}</h1>
-    <span>{{ site.Params.profileMode.subtitle }}</span>
-    <div class="buttons">
-      <a class="button" href="{{ "posts/" | relURL }}"><span class="button-inner">Browse all guides</span></a>
+    <p class="hub-intro">Manufacturer-written guides to carbon fiber materials, production and fitment. Built for aftermarket teams sourcing catalog parts or planning an OEM/ODM project.</p>
+    <div class="ccf-actions">
+      <a class="ccf-button ccf-primary" href="{{ "posts/" | relURL }}">Explore Technical Guides <span aria-hidden="true">→</span></a>
+      {{ partial "ccf-link.html" (dict "key" "official" "placement" "homepage" "label" "Visit CCF Official Website" "class" "ccf-button ccf-outline") }}
     </div>
   </div>
+  <figure class="hub-hero-photo">
+    {{ $factory := resources.Get "images/home/ccf-production-workshop.webp" }}
+    {{ $small := $factory.Resize "640x webp q80" }}
+    <img src="{{ $factory.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $factory.RelPermalink }} {{ $factory.Width }}w" sizes="(max-width: 760px) 100vw, (max-width: 1320px) 48vw, 630px" alt="Automotive carbon fiber production workshop at CCF in Qingyuan" width="{{ $factory.Width }}" height="{{ $factory.Height }}" fetchpriority="high">
+    <figcaption>CCF Production Workshop · Qingyuan</figcaption>
+  </figure>
 </section>
+<ul class="manufacturing-facts" aria-label="CCF manufacturing background">
+  <li><strong>Since 2006</strong><span>Composites manufacturing</span></li>
+  <li><strong>Since 2016</strong><span>Dry carbon production focus</span></li>
+  <li><strong>Prepreg &amp; Autoclave</strong><span>Dry carbon process</span></li>
+  <li><strong>OEM/ODM &amp; Wholesale</strong><span>International B2B supply</span></li>
+</ul>
 <section class="buyer-hub topic-overview" aria-labelledby="explore-topics">
-  <h2 id="explore-topics">Explore by topic</h2>
-  <div class="topic-links">{{ range hugo.Data.buyer_topics }}<a href="{{ "posts/" | relURL }}#{{ .id }}"><strong>{{ .title }}</strong><span>{{ .description }}</span></a>{{ end }}</div>
+  <div class="section-heading"><h2 id="explore-topics">Explore by Topic</h2><a href="{{ "posts/" | relURL }}">All technical guides <span aria-hidden="true">→</span></a></div>
+  <div class="topic-links">
+    {{ $images := dict
+      "materials" (dict "file" "carbon-fiber-weave-closeup.jpg" "alt" "Close-up of the weave and edge on a carbon fiber panel")
+      "manufacturing" (dict "asset" "images/home/ccf-autoclave.webp" "alt" "Open autoclave used for dry carbon fiber production at CCF")
+      "quality" (dict "file" "carbon-fiber-fitment-cover.jpg" "alt" "Technician working in a vehicle engine bay")
+      "applications" (dict "file" "bmw-m3-m4-carbon-cover.jpg" "alt" "BMW M3 on a road")
+      "sourcing" (dict "file" "carbon-fiber-import-cover.jpg" "alt" "Shipping containers at a port terminal")
+      "wholesale" (dict "file" "carbon-fiber-moq-cover.jpg" "alt" "Finished carbon fiber automotive part on a work surface")
+      "development" (dict "file" "carbon-fiber-engine-intake.jpg" "alt" "Molded carbon fiber intake components in an engine bay")
+    }}
+    {{ range hugo.Data.buyer_topics }}
+    <a class="topic-tile" href="{{ "posts/" | relURL }}#{{ .id }}">
+      {{ $image := index $images .id }}
+      {{ $photo := resources.Get ($image.asset | default "") }}
+      {{ with $image.file }}
+        {{ $photo = resources.FromString (printf "images/topics/%s" .) (readFile (printf "static/images/posts/%s" .)) }}
+      {{ end }}
+      {{ $thumb := $photo.Fill "540x270 Center webp q78" }}
+      <img src="{{ $thumb.RelPermalink }}" alt="{{ $image.alt }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" loading="lazy" decoding="async">
+      <div class="topic-tile-copy"><h3>{{ .title }} <span aria-hidden="true">↗</span></h3><p>{{ .description }}</p></div>
+    </a>
+    {{ end }}
+  </div>
+</section>
+{{ partial "home-featured.html" . }}
+{{ partial "home-business.html" . }}
+<section class="buyer-hub" aria-labelledby="latest-guides">
+  <div class="section-heading"><h2 id="latest-guides">Latest Articles</h2><a href="{{ "posts/" | relURL }}">Browse the library <span aria-hidden="true">→</span></a></div>
+  <ul class="latest-guides">
+    {{ range first 5 (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+    <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time><a href="{{ .RelPermalink }}">{{ .Title }}</a><span aria-hidden="true">→</span></li>
+    {{ end }}
+  </ul>
 </section>
 {{ partial "buyer-journey.html" . }}
 <section class="buyer-hub" aria-labelledby="buyer-decisions">
-  <h2 id="buyer-decisions">Start with your next purchasing decision</h2>
-  <p>Use the checklists to compare evidence, clarify unknowns and avoid committing to the wrong specification.</p>
+  <div class="section-heading"><div>
+    <h2 id="buyer-decisions">Start with your next purchasing decision</h2>
+    <p>Use the checklists to compare evidence, clarify unknowns and avoid committing to the wrong specification.</p>
+  </div></div>
   <div class="buyer-grid">
     {{ range (slice
       (dict "path" "posts/how-to-find-a-reliable-automotive-carbon-fiber-manufacturer" "label" "Verify a manufacturer" "text" "Check company identity, production roles and order-specific evidence.")

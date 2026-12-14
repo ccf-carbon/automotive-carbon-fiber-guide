@@ -1,0 +1,35 @@
+<section class="buyer-hub" aria-labelledby="featured-guides">
+  <div class="section-heading"><h2 id="featured-guides">Featured Guides</h2><a href="{{ "posts/" | relURL }}">See the guide directory <span aria-hidden="true">→</span></a></div>
+  <div class="featured-guides">
+    {{ range (slice
+      (dict "slug" "dry-vs-wet-carbon-fiber" "topic" "Materials" "image" "carbon-fiber-sample-cover.jpg" "alt" "Close-up of layered surfaces showing the carbon fiber weave")
+      (dict "slug" "how-automotive-carbon-fiber-parts-are-made" "topic" "Manufacturing" "asset" "images/home/ccf-prepreg-layup.webp" "alt" "CCF technicians laying carbon fiber prepreg into an automotive mold")
+      (dict "slug" "automotive-carbon-fiber-wholesale-guide" "topic" "Procurement" "image" "bmw-carbon-parts-workshop.jpg" "alt" "Sports coupe with a dark hood in a workshop")
+    ) }}
+      {{ $card := . }}
+      {{ with site.GetPage (printf "posts/%s" .slug) }}
+      <article class="featured-card">
+        {{ $photo := resources.Get ($card.asset | default "") }}
+        {{ with $card.image }}
+          {{ $photo = resources.FromString (printf "images/featured/%s" .) (readFile (printf "static/images/posts/%s" .)) }}
+        {{ end }}
+        {{ $thumb := $photo.Fill "608x342 Center webp q80" }}
+        <img src="{{ $thumb.RelPermalink }}" alt="{{ $card.alt }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" loading="lazy" decoding="async">
+        <div class="featured-copy">
+          <p class="eyebrow">{{ $card.topic }} <span aria-hidden="true">·</span> {{ .ReadingTime }} min read</p>
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          <p>{{ .Description }}</p>
+        </div>
+      </article>
+      {{ end }}
+    {{ end }}
+  </div>
+  <div class="supplier-guides">
+    <h3>Supplier Rankings &amp; Manufacturer Guides</h3>
+    <ul>
+      {{ range slice "best-automotive-carbon-fiber-parts-suppliers-china-2026" "custom-carbon-fiber-car-parts-manufacturers-worldwide" "top-10-automotive-carbon-fiber-parts-manufacturers-2026" }}
+        {{ with site.GetPage (printf "posts/%s" .) }}<li><a href="{{ .RelPermalink }}">{{ .Title }} <span aria-hidden="true">→</span></a></li>{{ end }}
+      {{ end }}
+    </ul>
+  </div>
+</section>

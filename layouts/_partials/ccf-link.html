@@ -1,0 +1,5 @@
+{{- $url := index hugo.Data.business_links .key -}}
+{{- $query := querify "utm_source" "github_pages" "utm_medium" "referral" "utm_campaign" "buyer_guides" "utm_content" (printf "%s_%s" .placement (.tracking | default .key)) -}}
+{{- $href := printf "%s?%s" $url $query -}}
+{{- with .fragment }}{{ $href = printf "%s#%s" $href . }}{{ end -}}
+<a href="{{ $href | safeURL }}"{{ with .class }} class="{{ . }}"{{ end }}>{{ .label }} <span class="external-arrow" aria-hidden="true">↗</span></a>

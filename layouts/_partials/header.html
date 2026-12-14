@@ -1,0 +1,38 @@
+<header class="ccf-header">
+  <div class="ccf-masthead">
+    <div class="ccf-header-inner">
+      <a class="ccf-identity" href="{{ "" | relURL }}" aria-label="CCF Knowledge Hub home">
+        <strong class="ccf-wordmark">CCF</strong><span>Automotive Carbon Fiber Manufacturer</span>
+      </a>
+      {{ partial "ccf-link.html" (dict "key" "official" "placement" "header" "label" "Official Website" "class" "ccf-official") }}
+    </div>
+  </div>
+  <div class="ccf-header-inner ccf-navigation">
+    <nav class="ccf-editorial-nav" aria-label="Knowledge hub">
+      {{ $current := . }}
+      {{ range site.Menus.main }}
+      <a href="{{ .URL }}"{{ if $current.IsMenuCurrent .Menu . }} aria-current="page"{{ else if $current.HasMenuCurrent .Menu . }} aria-current="location"{{ end }}>{{ .Name }}</a>
+      {{ end }}
+    </nav>
+    <nav class="ccf-commercial-nav" aria-label="CCF business solutions">
+      {{ partial "ccf-link.html" (dict "key" "products" "placement" "header" "label" "Products") }}
+      {{ partial "ccf-link.html" (dict "key" "wholesale" "placement" "header" "label" "Wholesale") }}
+      {{ partial "ccf-link.html" (dict "key" "oem" "placement" "header" "label" "OEM/ODM") }}
+      {{ partial "ccf-link.html" (dict "key" "contact" "placement" "header" "label" "Contact CCF" "class" "ccf-button ccf-primary") }}
+    </nav>
+    <div class="ccf-tools">
+      {{ $directory := site.GetPage "/posts" }}
+      {{ $search := printf "%s#guide-search" $directory.RelPermalink }}
+      {{ if eq .RelPermalink $directory.RelPermalink }}{{ $search = "#guide-search" }}{{ end }}
+      <a class="ccf-icon" href="{{ $search }}" aria-label="Search guides" title="Search guides">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="m15 15 5 5"></path></svg>
+      </a>
+      {{ if not site.Params.disableThemeToggle }}
+      <button class="ccf-icon" id="theme-toggle" type="button" aria-label="Toggle light or dark theme" title="Toggle light or dark theme">
+        <svg class="theme-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.5 15A8.5 8.5 0 0 1 9 3.5 8.5 8.5 0 1 0 20.5 15Z"></path></svg>
+        <svg class="theme-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2 2m11.6 11.6 2 2m0-15.6-2 2M6.2 17.8l-2 2"></path></svg>
+      </button>
+      {{ end }}
+    </div>
+  </div>
+</header>
