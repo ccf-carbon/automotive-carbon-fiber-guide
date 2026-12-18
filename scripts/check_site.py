@@ -196,7 +196,9 @@ if [line for line in robots.splitlines() if line.lower().startswith('sitemap:')]
 ]:
     errors.append('robots.txt must reference the production sitemap')
 
-source_guides = {path.stem for path in (options.content_dir / 'posts').glob('*.md') if path.name != '_index.md'}
+source_posts = options.content_dir / 'posts'
+source_guides = {path.stem for path in source_posts.glob('*.md') if path.name != '_index.md'}
+source_guides.update(path.parent.name for path in source_posts.glob('*/index.md'))
 if {path.parent.name for path in (ROOT / 'posts').glob('*/index.html')} != source_guides:
     errors.append('Published guide pages do not match the source articles')
 
